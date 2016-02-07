@@ -4,7 +4,7 @@ Welcome to the Matlab-Editor-Plugin wiki!
 For now it justs adds a KeyReleasedListener to the Matlab-Editor which executes custom functions passed in by the user
 
 # Setup
-## What do i need
+## What do i need?
 1. of all you need Matlab.
 2. you need to download the matlabcontrol package here [https://code.google.com/archive/p/matlabcontrol/](https://code.google.com/archive/p/matlabcontrol/)
 3. create a Matlab function <MyKeyReleaseFunction>
