@@ -30,12 +30,9 @@ For now it justs adds a KeyReleasedListener to the Matlab-Editor which executes 
     clear classes,     clc
     javaaddpath('<path>\matlabcontrol-4.1.0.jar')
     javaaddpath('<path>\matlab-editor-plugin_01.jar')
-    import at.justin.matlab.EditorApp;
-    import at.justin.matlab.Settings;
-
     at.justin.matlab.Settings.loadSettings(<path>/CustomProps.props',...
                                           <path>/DefaultProps.props')
-    ea = EditorApp.getInstance();
+    ea = at.justin.matlab.EditorApp.getInstance();
     ea.setCallbacks();
     ea.addMatlabCallback('MyKeyReleaseFunction');
 ```
