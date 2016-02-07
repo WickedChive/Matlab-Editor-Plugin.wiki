@@ -1,7 +1,7 @@
 Welcome to the Matlab-Editor-Plugin wiki!
 
 # What is it?
-For now it justs adds a KeyReleasedListener to the Matlab-Editor which executes custom functions passed in by the user
+For now it justs adds a KeyReleasedListener to the Matlab-Editor which executes custom matlab functions passed in by the user
 
 # Setup
 ## What do i need?
