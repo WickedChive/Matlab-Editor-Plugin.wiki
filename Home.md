@@ -9,7 +9,7 @@ For now it justs adds a KeyReleasedListener to the Matlab-Editor which executes 
 3. create a Matlab function <MyKeyReleaseFunction>
     ```Matlab
     function out = MyKeyReleaseFunction(keyEvent)
-    if nargin == 0; return; end`
+    if nargin == 0; return; end
     % this is necessary, the first thing happen is trying find out whether 
     % the passed function is a valid matlab function or not
     ctrlFlag = evnt.isControlDown;
