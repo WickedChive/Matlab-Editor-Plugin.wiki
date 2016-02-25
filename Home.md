@@ -32,7 +32,7 @@ It'll add following features to Matlab, and it's editor
     clear classes,     clc
     javaaddpath('<path>\matlabcontrol-4.1.0.jar')
     javaaddpath('<path>\matlab-editor-plugin_01.jar')
-    at.justin.matlab.Settings.loadSettings(<path>/CustomProps.props',...
+    at.justin.matlab.util.Settings.loadSettings(<path>/CustomProps.props',...
                                           <path>/DefaultProps.props')
     ea = at.justin.matlab.EditorApp.getInstance();
     ea.setCallbacks();
@@ -42,8 +42,7 @@ It'll add following features to Matlab, and it's editor
 ## Predefined Features
 ### Clipboard Stack
 Accessible via `CTRL + SHIFT + V`. Can be closed by pressing `ESCAPE`, moved around by dragging the frame. A double click will insert selected text from ClipboardStack to matlab 
-
-
-
-
- 
+### File Structure
+Accessible via `CTRL + F12`. Can be closed by pressing `ESCAPE`, moved around by dragging the frame. Will show class methods and functions, as well as sections in a tree. Selecting a node will jump to selected function/method/section
+### Details View
+If active editor is changed, details view will now be automatically synched. This behaviour can be changed if `autoDetailViewer` is set to `false` in `CustomProps.properties`.
