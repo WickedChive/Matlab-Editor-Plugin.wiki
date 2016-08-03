@@ -6,8 +6,9 @@ It'll add following features to Matlab, and it's editor
 * ClipboardStack: stores the previous 10 strings copied to clipboard from matlab.
 
 ## Setup
-1. you need Matlab, at least 2014a (i only tried 2014a, 2015a, 2015b, 2016a)
-2. you need to download the matconsolectl package here [https://github.com/diffplug/matconsolectl](https://github.com/diffplug/matconsolectl)
+1. you need Matlab, at least 2014a (i only tried from 2014a to 2016b_pre)
+2. you need to download the matconsolectl package here [https://github.com/diffplug/matconsolectl](https://github.com/diffplug/matconsolectl) (is included in download page: All code up to tags/original:
+Copyright (c) 2013, Joshua Kaplan)
 3. create a Matlab function <MyKeyReleaseFunction>
     ```Matlab
     function out = MyKeyReleaseFunction(keyEvent)
@@ -43,6 +44,6 @@ It'll add following features to Matlab, and it's editor
 ### Clipboard Stack
 Accessible via `CTRL + SHIFT + V`. Can be closed by pressing `ESCAPE`, moved around by dragging the frame. A double click will insert selected text from ClipboardStack to matlab 
 ### File Structure
-Accessible via `CTRL + F12`. Can be closed by pressing `ESCAPE`, moved around by dragging the frame. Will show class methods and functions, as well as sections in a tree. Selecting a node will jump to selected function/method/section
+Accessible via `CTRL + F12`. Can be closed by pressing `ESCAPE`, moved around by dragging the frame. Will show class methods and functions, as well as sections in a tree. Selecting a node will jump to selected function/method/section. Searching Sections, and Functions using simple contains or regular expressions (toggleable in focused window via `CTRL + F12`).
 ### Details View
 If active editor is changed, details view will now be automatically synched. This behaviour can be changed if `autoDetailViewer` is set to `false` in `CustomProps.properties`.
