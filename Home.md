@@ -4,6 +4,7 @@ Welcome to the Matlab-Editor-Plugin wiki!
 It'll add following features to Matlab, and it's editor
 * KeyPressListener: executes custom matlab functions passed in by the user beforehand
 * ClipboardStack: stores the previous 10 strings copied to clipboard from matlab.
+* FileStructure: searching through functions and sections
 
 ## Setup
 1. you need Matlab, at least 2014a (i only tried from 2014a to 2016b_pre)
@@ -26,15 +27,32 @@ Copyright (c) 2013, Joshua Kaplan)
     if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
         fprintf('ALT + INSERT\n')
     end
-```
+    ```
+4. create `DefaultProps.properties` and `CustomProps.properties` in desired folder. Currently available settings
+    ```Properties
+    # enables/disables messages from the at.justin.matlab packages
+    verbose = 0
 
-4. start Matlab and run following
-    ```Matlab
-    clear classes,     clc
+    # if enabled properties will be reloaded before each getProperty* call
+    autoReloadProps = true
+
+    # if enabled operators such as ++ will be replaced accordingly. e.g.: "i++" -> "i = i + "
+    enableDoubleOperator = true
+
+    # background color for the breakpointview as int 0..255
+    bpColorR = 179
+    bpColorG = 203
+    bpColorB = 111
+
+    # Automatically switches file for detailviewer (matlabs internal filestructure
+    autoDetailViewer = true
+    ```
+5. start Matlab and run following
+```Matlab
     javaaddpath('<path>\matconsolectl-4.4.1.jar')
-    javaaddpath('<path>\MEP_1622a.jar')
-    at.justin.matlab.util.Settings.loadSettings(<path>/CustomProps.props',...
-                                          <path>/DefaultProps.props')
+    javaaddpath('<path>\MEP_1632a.jar')
+    at.justin.matlab.util.Settings.loadSettings(<path>/CustomProps.properties',...
+                                          <path>/DefaultProps.properties')
     ea = at.justin.matlab.EditorApp.getInstance();
     ea.setCallbacks();
     ea.addMatlabCallback('MyKeyReleaseFunction');
