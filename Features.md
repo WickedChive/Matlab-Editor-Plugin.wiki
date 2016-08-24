@@ -6,7 +6,7 @@ when switching files in matlab the detail viewer will be updated automatically. 
 Opened via `CTRL + F12`, showing either sections or functions, pressing `CTRL + F12` again toggles regex search.
 Pressing `ARROW UP` or `ARROW DOWN` while in the text field will automatically jump to that line in editor (so does clicking). `Double Click` or `ENTER` will jump to that line and will close the window.  `ESC` will exit without jumping to any line.
 
-![FileStructure](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/FileStructure.PNG)
+![FileStructure](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/FileStructure2.PNG)
 
 # Clipboard Stack
 Every `CTRL + C` while in Matlab's editor will be stored in the Clipboard stack. This way up to 10 copied texts can be stored.
