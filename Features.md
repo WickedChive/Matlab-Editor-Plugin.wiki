@@ -1,5 +1,5 @@
 # Auto Detail Viewer
-when switching files in matlab the detail viewer will be updated automatically.
+when switching files in matlab the detail viewer will be updated automatically. Changing the state of the Checkbox (see image) will automatically toggle this behavior.
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
 
 # File Structure 
@@ -13,3 +13,7 @@ Every `CTRL + C` while in Matlab's editor will be stored in the Clipboard stack.
 Pressing `CTRL + SHIFT + V` will open up the window. `ARROW UP` or `ARROW DOWN` will select desired string to insert pressing `ENTER` or performing a `Double Click` will insert and close the window on currently selected place (line and column in Matlab's editor). `ESC` will exit without inserting anything to Matlab's editor.
 
 ![ClipboardStack](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/ClipboardStack.PNG)
+
+# Preferences
+Preferences can now be changed in Matlab's default preference window
+![Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Preferences.PNG)
