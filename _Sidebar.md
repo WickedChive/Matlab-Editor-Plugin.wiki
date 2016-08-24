@@ -13,3 +13,5 @@
 [File Structure](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
 
 [Clipboard Stack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
+
+[Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#preferences)
