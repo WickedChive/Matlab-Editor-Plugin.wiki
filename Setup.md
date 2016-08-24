@@ -8,4 +8,13 @@
 * download the jar files from the latest release (V1634b). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
 * execute MEP_V####.jar
 
+## Installer
+[[https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Installer.PNG]]
+
+* red means location is invalid either one or bothh jar files or javaclasspath.txt is not found.
+* browse to the location of jar files, or the javaclasspath.txt
+* choose an installation directory for MEP
+
+### What it does
+The Installer will copy both jar files to desired location and will modify the javaclasspath.txt accordingly.
 
