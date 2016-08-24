@@ -11,7 +11,7 @@ This file is named `MEPSRC_SC`.
    % ${DATE}, ${AUTHORLONG}, ${COMPANY}
 ```
 
-then Typing %SC% in matlab's editor will insert `% YYYY-MM-DD, FirstName LastName, COMPANY`.
+then Typing `%SC%` in matlab's editor will insert `% YYYY-MM-DD, FirstName LastName, COMPANY`.
 
 
 
