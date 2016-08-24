@@ -1,1 +1,11 @@
+# General
+* you need Matlab, at least 2014a (i only tried from 2014a to 2016b_pre)
+* you need to download the matconsolectl package here https://github.com/diffplug/matconsolectl (is included in download page.
+
+ > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
+
 # V1634b
+* download the jar files from the latest release (V1634b). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
+* execute MEP_V####.jar
+
+
