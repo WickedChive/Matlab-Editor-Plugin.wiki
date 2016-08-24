@@ -26,3 +26,31 @@ The Installer will copy both *.jar files and *.properties to desired location an
     ea.setCallbacks();
 ```
 
+## Creating custom key press callbacks in editor
+create MyKeyReleaseFunction.m in matlabs search path
+ ```Matlab
+    function out = MyKeyReleaseFunction(keyEvent)
+    if nargin == 0; return; end
+    % this is necessary, the first thing happen is trying find out whether 
+    % the passed function is a valid matlab function or not
+    ctrlFlag = evnt.isControlDown;
+    shiftFlag = evnt.isShiftDown;
+    altFlag = evnt.isAltDown;
+    ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
+    ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
+    ctrlOnlyFlag = ctrlFlag && ~shiftFlag && ~altFlag;
+    altOnlyFlag = ~ctrlFlag && ~shiftFlag && altFlag;`
+    
+    if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
+        fprintf('ALT + INSERT\n')
+    end
+```
+after that go to your startup file and add this line 
+```Matlab
+    ea.addMatlabCallback('MyKeyReleaseFunction');
+```
+below 
+```Matlab
+    ea = at.justin.matlab.EditorApp.getInstance();
+    ea.setCallbacks();
+```
