@@ -1,5 +1,15 @@
+# Setup
 [Setup](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup)
 
 [Installer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#installer)
 
 [modifying matlab startup](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#modifying-matlabs-startup)
+
+# Features
+[Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features)
+
+[Auto Detail Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#auto-detail-viewer)
+
+[File Structure](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
+
+[Clipboard Stack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
