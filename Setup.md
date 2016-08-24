@@ -18,3 +18,11 @@
 ### What it does
 The Installer will copy both *.jar files and *.properties to desired location and will modify the javaclasspath.txt accordingly.
 
+## Modifying Matlabs startup
+```Matlab
+    at.justin.matlab.util.Settings.loadSettings(<path>/CustomProps.properties',...
+                                                <path>/DefaultProps.properties')
+    ea = at.justin.matlab.EditorApp.getInstance();
+    ea.setCallbacks();
+```
+
