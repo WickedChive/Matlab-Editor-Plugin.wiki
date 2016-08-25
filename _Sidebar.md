@@ -15,3 +15,5 @@
 [Clipboard Stack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
 
 [Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#preferences)
+
+[Planned Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Planned-Features)
