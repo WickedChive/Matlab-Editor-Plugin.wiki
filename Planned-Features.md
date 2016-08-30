@@ -17,4 +17,5 @@ then Typing `%SC%` in matlab's editor will insert `% YYYY-MM-DD, FirstName LastN
 Managing bookmarks, storing them naming them automatically add stored bookmarks (if file is opened).
 If a file with stored bookmarks is opened automatically adding bookmarks to bookmarkbar.
 
+(DONE - Future release)
 
