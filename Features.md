@@ -17,3 +17,32 @@ Pressing `CTRL + SHIFT + V` will open up the window. `ARROW UP` or `ARROW DOWN` 
 # Preferences
 Preferences can now be changed in Matlab's default preference window
 ![Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Preferences.PNG)
+
+# Custom keyrelease functions
+create a Matlab function e.g. `MyKeyReleaseFunction`
+
+```Matlab
+     function out = MyKeyReleaseFunction(keyEvent)
+     if nargin == 0; out = []; return; end
+     % this is necessary, the first thing happen is trying find out whether 
+     % the passed function is a valid matlab function or not
+     ctrlFlag = evnt.isControlDown;
+     shiftFlag = evnt.isShiftDown;
+     altFlag = evnt.isAltDown;
+     ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
+     ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
+     ctrlOnlyFlag = ctrlFlag && ~shiftFlag && ~altFlag;
+     altOnlyFlag = ~ctrlFlag && ~shiftFlag && altFlag;`
+     
+     if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
+         fprintf('ALT + INSERT\n')
+         out = 1;
+     end
+```
+
+add your function to the callbackstack:
+
+```Matlab
+     ea = at.justin.matlab.EditorApp.getInstance();
+     ea.addMatlabCallback('MyKeyReleaseFunction');
+```
