@@ -12,10 +12,3 @@ This file is named `MEPSRC_SC`.
 ```
 
 then Typing `%SC%` in matlab's editor will insert `% YYYY-MM-DD, FirstName LastName, COMPANY`.
-
-# Bookmarks
-Managing bookmarks, storing them naming them automatically add stored bookmarks (if file is opened).
-If a file with stored bookmarks is opened automatically adding bookmarks to bookmarkbar.
-
-(DONE - Future release)
-
