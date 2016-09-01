@@ -56,10 +56,6 @@ below
 ```
 
 # Uninstall
-* Type 
-```Matlab 
-   edit javaclasspath.txt 
-```
-and remove the lines containing MEP_*.jar and matconsolect*.jar.
+* Type `edit javaclasspath.txt` and remove the lines containing MEP_*.jar and matconsolect*.jar.
 * close Matlab
 * remove files from installation folder
