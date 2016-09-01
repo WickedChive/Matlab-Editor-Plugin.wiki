@@ -18,6 +18,12 @@ Pressing `CTRL + SHIFT + V` will open up the window. `ARROW UP` or `ARROW DOWN` 
 Preferences can now be changed in Matlab's default preference window
 ![Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Preferences.PNG)
 
+# Bookmarks
+Every `Bookmark` added will be stored in the BookmarksViewer. Pressing `<BOOKMARK SHORTCUT> (shift toggled)` will open up the window. 
+E.g.: `CTRL + F2` (default) will toggle bookmarks in editor so `CTRL + SHIFT + F2` will open BookmarksViewer. `ESC` will exit the window. Bookmarks are stored and will be restored if an Editor or Matlab has been closed and opened again.
+
+![BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Bookmarks.PNG)
+
 # Custom keyrelease functions
 create a Matlab function e.g. `MyKeyReleaseFunction`
 
