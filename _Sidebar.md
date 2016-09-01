@@ -16,4 +16,6 @@
 
 [Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#preferences)
 
+[Bookamrks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
+
 [Planned Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Planned-Features)
