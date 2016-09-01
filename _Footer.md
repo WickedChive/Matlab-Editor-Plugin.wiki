@@ -1,0 +1,1 @@
+[Download latest release](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)
