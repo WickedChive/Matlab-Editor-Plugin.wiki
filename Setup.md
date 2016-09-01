@@ -54,3 +54,12 @@ below
     ea = at.justin.matlab.EditorApp.getInstance();
     ea.setCallbacks();
 ```
+
+# Uninstall
+* Type 
+```Matlab 
+   edit javaclasspath.txt 
+```
+and remove the lines containing MEP_*.jar and matconsolect*.jar.
+* close Matlab
+* remove files from installation folder
