@@ -21,6 +21,8 @@ Preferences can now be changed in Matlab's default preference window
 # Bookmarks
 Every `Bookmark` added will be stored in the BookmarksViewer. Pressing `<BOOKMARK SHORTCUT> (shift toggled)` will open up the window. 
 E.g.: `CTRL + F2` (default) will toggle bookmarks in editor so `CTRL + SHIFT + F2` will open BookmarksViewer. `ESC` will exit the window. Bookmarks are stored and will be restored if an Editor or Matlab has been closed and opened again.
+## FYI
+Editing matlab source code outside of matlab (e.g. notepad, or any version control system like git) will not update bookmarks and might render them useless.
 
 ![BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Bookmarks.PNG)
 
