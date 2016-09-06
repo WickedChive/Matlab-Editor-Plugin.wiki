@@ -18,14 +18,15 @@
 ### What it does
 The Installer will copy both *.jar files and *.properties to desired location and will modify the javaclasspath.txt accordingly.
 
-## Modifying Matlabs startup
+## Modifying Matlab's startup
+Add the following to `startup.m`
 ```Matlab
     at.justin.matlab.Start.start('<path>/CustomProps.properties', ...
                                  '<path>/DefaultProps.properties');
 ```
 
 ## Creating custom key press callbacks in editor
-create MyKeyReleaseFunction.m in matlabs search path
+create MyKeyReleaseFunction.m in Matlab's search path
  ```Matlab
     function out = MyKeyReleaseFunction(keyEvent)
     if nargin == 0; return; end
@@ -43,13 +44,13 @@ create MyKeyReleaseFunction.m in matlabs search path
         fprintf('ALT + INSERT\n')
     end
 ```
-after that go to your startup file and add this line 
+after that go to your `startup.m` file and add this line 
 ```Matlab
     ea = at.justin.matlab.EditorApp.getInstance();
     ea.addMatlabCallback('MyKeyReleaseFunction');
 ```
 
-Now your startup.m should look like this:
+Now it (`startup.m`) should look like this:
 ```Matlab
     at.justin.matlab.Start.start('<path>/CustomProps.properties', ...
                                  '<path>/DefaultProps.properties');
@@ -58,7 +59,7 @@ Now your startup.m should look like this:
 ```
 
 # Uninstall
-* Type `edit javaclasspath.txt` and remove the lines containing MEP_*.jar and matconsolect*.jar.
-* remove necessary lines from startup.m
+* Type `edit javaclasspath.txt` and remove the lines containing `MEP_*.jar` and `matconsolect*.jar`.
+* remove necessary lines from `startup.m`
 * close Matlab
 * remove files from installation folder
