@@ -26,7 +26,7 @@ Add the following to `startup.m`
 ```
 
 ## Creating custom key press callbacks in editor
-create MyKeyReleaseFunction.m in Matlab's search path
+create `MyKeyReleaseFunction.m` in Matlab's search path
  ```Matlab
     function out = MyKeyReleaseFunction(keyEvent)
     if nargin == 0; return; end
