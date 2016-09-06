@@ -11,12 +11,12 @@
 ## Installer
 [[https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Installer.PNG]]
 
-* red means location is invalid either one or both jar files or javaclasspath.txt is not found.
-* browse to the location of jar files, or the javaclasspath.txt
+* red means location is invalid either one or both `*.jar` files or `javaclasspath.txt` is not found.
+* browse to the location of `*.jar` files, or the `javaclasspath.txt`
 * choose an installation directory for MEP
 
 ### What it does
-The Installer will copy both *.jar files and *.properties to desired location and will modify the javaclasspath.txt accordingly.
+The Installer will copy both `*.jar` files and `*.properties` to desired location and will modify the `javaclasspath.txt` accordingly.
 
 ## Modifying Matlab's startup
 Add the following to `startup.m`
