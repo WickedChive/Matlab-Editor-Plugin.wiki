@@ -18,6 +18,19 @@
 ### What it does
 The Installer will copy both `*.jar` files and `*.properties` to desired location and will modify the `javaclasspath.txt` accordingly.
 
+## Manual Installation
+* Copy both jar files to desired location. e.g.: `C:\Programme\Matlab\MEP\`
+* Open `MEP_*.jar` with any archive viewer (e.g. 7zip).
+* copy `DefaultProps.properties` from properties folder and insert it in the same folder as the `*.jar` files.
+* copy `DefaultProps.properties` and rename it to `CustomProps.properties`.
+* Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files
+e.g.:
+```
+    C:\Programme\Matlab\MEP\MEP_#####.jar
+    C:\Programme\Matlab\MEP\matconsolectl-4.4.2.jar
+```
+* restart matlab
+
 ## Modifying Matlab's startup
 Add the following to `startup.m`
 ```Matlab
