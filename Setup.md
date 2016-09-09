@@ -23,11 +23,11 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 * Open `MEP_*.jar` with any archive viewer (e.g. 7zip).
 * copy `DefaultProps.properties` from properties folder and insert it in the same folder as the `*.jar` files.
 * copy `DefaultProps.properties` and rename it to `CustomProps.properties`.
-* Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files
+* Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files (optionally you can add them dynamically, just make sure to add matconsolectl before MEP)
 e.g.:
 ```
-    C:\Programme\Matlab\MEP\MEP_#####.jar
     C:\Programme\Matlab\MEP\matconsolectl-4.4.2.jar
+    C:\Programme\Matlab\MEP\MEP_#####.jar
 ```
 * restart matlab
 
