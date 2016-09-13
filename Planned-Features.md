@@ -12,3 +12,9 @@ This file is named `MEPSRC_SC`.
 ```
 
 then Typing `%SC%` in matlab's editor will insert `% YYYY-MM-DD, FirstName LastName, COMPANY`.
+
+# Make folproof
+At the moment settings are not checked. Entering invalid or insane values will probably throw tons of errors or might crash the system as a whole (if this happens... Well done)
+
+# find a way to unit test it.
+Seriously I should find a way.
