@@ -3,6 +3,7 @@
   * [Installer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#installer)
   * [modifying matlab startup](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#modifying-matlabs-startup)
   * [Create custom keyboard callbacks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
+  * [Uninstall](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#uninstall)
 * [Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features)
   * [Auto Detail Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#auto-detail-viewer)
   * [File Structure](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
