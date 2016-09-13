@@ -5,7 +5,7 @@ when switching files in matlab the detail viewer will be updated automatically. 
 # File Structure 
 Opened via `CTRL + F12`, showing either sections or functions, pressing `CTRL + F12` again toggles regex search.
 `Double Click` or `ENTER` will jump to that line and will close the window.  `ESC` will exit without jumping to any line.
-It'll also display documentation lines of currently selected function.
+It'll also display documentation lines of currently selected function. Three icon sets are available (`Matlab`, `IntelliJ`, `Eclipse`) to display properties of functions.
 
 ![FileStructure](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/FileStructure3.PNG)
 
