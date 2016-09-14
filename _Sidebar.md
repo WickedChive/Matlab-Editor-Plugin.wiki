@@ -13,6 +13,6 @@
   * [Custom KeyCombinations](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#custom-keyrelease-functions)
   * [Planned Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Planned-Features)
 * [Releases](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)
-* [Latest release notes](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Release-Notes)
+  * [Latest release notes](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Release-Notes)
 * [Known Problems](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Known-Problems)
 
