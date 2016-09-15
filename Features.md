@@ -3,15 +3,15 @@ when switching files in matlab the detail viewer will be updated automatically. 
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
 
 # File Structure 
-Opened via `CTRL + F12`, showing either sections or functions, pressing `CTRL + R` toggles regex search.
-`Double Click` or `ENTER` will jump to that line and will close the window.  `ESC` will exit without jumping to any line.
+Opened via <kbd>CTRL</kbd> + <kbd>F12</kbd>, showing either sections or functions, pressing <kbd>CTRL</kbd> +  <kbd>R</kbd> toggles regex search.
+`Double Click` or <kbd>ENTER</kbd> will jump to that line and will close the window. <kbd>ESC</kbd> will exit without jumping to any line.
 It'll also display documentation lines of currently selected function. Three icon sets are available (`Matlab`, `IntelliJ`, `Eclipse`) to display properties of functions.
 
 ![FileStructure](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/FileStructure3.PNG)
 
 # Clipboard Stack
-Every `CTRL + C` while in Matlab's editor will be stored in the Clipboard stack. This way up to 10 copied texts can be stored.
-Pressing `CTRL + SHIFT + V` will open up the window. `ARROW UP` or `ARROW DOWN` will select desired string to insert pressing `ENTER` or performing a `Double Click` will insert and close the window on currently selected place (line and column in Matlab's editor). `ESC` will exit without inserting anything to Matlab's editor.
+Every <kbd>CTRL</kbd> + <kbd>C</kbd> while in Matlab's editor will be stored in the Clipboard stack. This way up to 10 copied texts can be stored.
+Pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>V</kbd> willopen up the window. <kbd>UP</kbd> or <kbd>DOWN</kbd> will select desired string to insert pressing <kbd>ENTER</kbd> or performing a `Double Click` will insert and close the window on currently selected place (line and column in Matlab's editor). <kbd>ESC</kbd> will exit without inserting anything to Matlab's editor.
 
 ![ClipboardStack](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/ClipboardStack.PNG)
 
@@ -21,7 +21,7 @@ Preferences can now be changed in Matlab's default preference window
 
 # Bookmarks
 Every `Bookmark` added will be stored in the BookmarksViewer. Pressing `<BOOKMARK SHORTCUT> (shift toggled)` will open up the window. 
-E.g.: `CTRL + F2` (default) will toggle bookmarks in editor so `CTRL + SHIFT + F2` will open BookmarksViewer. `ESC` will exit the window. Bookmarks are stored and will be restored if an Editor or Matlab has been closed and opened again.
+E.g.: <kbd>CTRL</kbd> + <kbd>F2</kbd> (default) will toggle bookmarks in editor so <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F2</kbd> will open BookmarksViewer. <kbd>ESC</kbd> will exit the window. Bookmarks are stored and will be restored if an Editor or Matlab has been closed and opened again.
 ![BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Bookmarks.PNG)
 ## FYI
 Editing matlab source code outside of matlab (e.g. notepad, or any version control system like git) will not update bookmarks and might render them useless.
