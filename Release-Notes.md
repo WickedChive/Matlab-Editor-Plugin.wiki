@@ -1,3 +1,5 @@
+[Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
+
 # V1637b
 * enhancements 
   * [#7](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/7) add copied strings from console to clipboardstack
