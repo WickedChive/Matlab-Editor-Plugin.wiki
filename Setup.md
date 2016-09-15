@@ -42,20 +42,25 @@ Add the following to `startup.m`
 create `MyKeyReleaseFunction.m` in Matlab's search path
  ```Matlab
     function out = MyKeyReleaseFunction(keyEvent)
-    if nargin == 0; return; end
-    % this is necessary, the first thing happen is trying find out whether 
-    % the passed function is a valid matlab function or not
-    ctrlFlag = evnt.isControlDown;
-    shiftFlag = evnt.isShiftDown;
-    altFlag = evnt.isAltDown;
-    ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
-    ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
-    ctrlOnlyFlag = ctrlFlag && ~shiftFlag && ~altFlag;
-    altOnlyFlag = ~ctrlFlag && ~shiftFlag && altFlag;`
-    
-    if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
-        fprintf('ALT + INSERT\n')
-    end
+     if nargin == 0; out = []; return; end
+     % this is necessary, the first thing happen is trying find out whether 
+     % the passed function is a valid matlab function or not
+     ctrlFlag = keyEvent.isControlDown;
+     shiftFlag = keyEvent.isShiftDown;
+     altFlag = keyEvent.isAltDown;
+     ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
+     ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
+     ctrlOnlyFlag = ctrlFlag && ~shiftFlag && ~altFlag;
+     altOnlyFlag = ~ctrlFlag && ~shiftFlag && altFlag;
+
+     srcString = keyEvent.getSource.getClass.toString;
+     isEditor = srcString.endsWith('EditorSyntaxTextPane');
+     isCmdWin = srcString.endsWith('XCmdWndView');
+     
+     if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
+         fprintf('ALT + INSERT\n')
+         out = 1;
+     end
 ```
 after that go to your `startup.m` file and add this line 
 ```Matlab
