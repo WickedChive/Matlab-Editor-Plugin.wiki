@@ -11,7 +11,7 @@
   * [Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#preferences)
   * [Bookamrks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
   * [Custom KeyCombinations](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#custom-keyrelease-functions)
-  * [Planned Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Planned-Features)
+  * [Planned Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 * [Releases](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)
   * [Release Notes](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Release-Notes)
 
