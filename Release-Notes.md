@@ -9,7 +9,7 @@
 *  FileStructure
   * Fixed performance issue with filestructure @EditorWrapper
   * Introduced to display method attributes
-  * Changed shortcut to toggle reflex search
+  * Changed shortcut to toggle regex search
   * Font size for documentation can now be changed
 * EditorWrapper
   * Performance fix
