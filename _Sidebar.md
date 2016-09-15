@@ -14,4 +14,4 @@
   * [Planned Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 * [Releases](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)
   * [Release Notes](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Release-Notes)
-
+* [Known problems/bugs](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
