@@ -1,5 +1,16 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1638a
+* enhancements 
+  * [#18](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/18) enabled multiple selection in Bookmarks
+  * [#12](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/12) duplicate current line with <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>
+  * [#11](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/11) delete current line with <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
+  * [#13](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/13) user can now choose which feature to enable/disable
+* fixes
+  * [#17](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/17) fixed endless loop when deleting line with bookmark
+  * [#6](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/6) callbacks are now set in undocked windows
+  * [#19](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/19) fixed issue where lines are not counting correctly
+
 # V1637b
 * enhancements 
   * [#7](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/7) add copied strings from console to clipboardstack
