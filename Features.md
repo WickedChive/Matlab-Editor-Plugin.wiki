@@ -1,3 +1,6 @@
+# Duplicate or Remove current line
+to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
+
 # Auto Detail Viewer
 when switching files in matlab the detail viewer will be updated automatically. Changing the state of the Checkbox (see image) will automatically toggle this behavior.
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
