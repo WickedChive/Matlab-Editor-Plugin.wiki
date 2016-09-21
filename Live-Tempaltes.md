@@ -11,3 +11,22 @@ Pressing <kbd>Enter</kbd>, or the "Insert" button will insert text at cursor pos
 
 The "Edit" button will open up the selected template in Matlab.
 The "New Action" button will create a new template.
+
+# Creating Templates
+Open up the TemplateViewer (<kbd>CTRL</kbd> + <kbd>INSERT</kbd>) and press the "New Action" button, and insert a name for your template (note actions are case insensitive). Pressing ok will create the Template with following content.
+```Matlab
+  %% MEPRBEGIN
+  % One line description here please.
+  %
+  % Tags: Tag1, Tag2
+  %
+  % V1.0 | ${DATE} | ${AUTHORLONG} | Creation
+  %% MEPREND
+  %% FUNCHANDLEBEGIN
+  $VAR_1$ ${@()questdlg('question?)','title','answer1','answer2','answer3')}
+  %% FUNCHANDLEEND
+  
+  %% custom variables inside this live templates
+  var1 = $VAR_1$
+```
+
