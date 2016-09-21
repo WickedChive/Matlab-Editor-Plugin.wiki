@@ -63,4 +63,4 @@ add your function to the callbackstack:
 ```
 
 # Live Templates
-Follow [this link](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Tempaltes)
+Follow [this link](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates)
