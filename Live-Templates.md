@@ -29,7 +29,7 @@ The "Edit" button will open up the selected template in Matlab.
 The "New Action" button will create a new template.
 
 # Creating Templates
-Open up the TemplateViewer (<kbd>CTRL</kbd> + <kbd>INSERT</kbd>) and press the "New Action" button, and insert a name for your template (note actions are case insensitive). Pressing ok will create the Template with following content.
+Open up the TemplateViewer (<kbd>CTRL</kbd> + <kbd>INSERT</kbd>) and press the "New Action" button, and insert a name for your template (note templates are case insensitive). Pressing ok will create the Template with following content.
 ```Matlab
   %% MEPRBEGIN
   % One line description here please.
