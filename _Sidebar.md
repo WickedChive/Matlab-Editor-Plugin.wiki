@@ -6,6 +6,7 @@
   * [Create custom keyboard callbacks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
   * [Uninstall](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#uninstall)
 * [Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features)
+  * [Default Keyboard Shortcuts](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#default-keyboard-shortcuts)
   * [Auto Detail Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#auto-detail-viewer)
   * [File Structure](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
   * [Clipboard Stack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
