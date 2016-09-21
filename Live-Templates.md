@@ -1,6 +1,7 @@
 # Setup
 If you where running the installer live templates should be inside your installation folder of MEP. If not
-open MEP with any archive viewer (e.g. 7zip) and copy `Replacements` folder in the same directory as MEP*.jar
+open MEP with any archive viewer (e.g. 7zip) and copy `Replacements` folder in the same directory as MEP*.jar.
+Also make sure that `feature.enableReplacements` is set to `true` (see [preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#preferences))
 
 # How to use Live Templates
 I've delivered some basic templates for you as examples. You can either insert them via the Viewer (see [Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)) or typing the command directly e.g. `%THIS%`.
