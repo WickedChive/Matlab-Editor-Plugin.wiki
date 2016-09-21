@@ -38,5 +38,8 @@ Open up the TemplateViewer (<kbd>CTRL</kbd> + <kbd>INSERT</kbd>) and press the "
 `% Tags:` defines a line to give the templates some tags to filter them in the LiveTemplateViewer
 ## Function block
 `%% FUNCHANDLEBEGIN` and `%% FUNCHANDLEEND` defines a function handle block. to work properly a function handle has to return a string (char).
+`$VAR_1$` defines a variable (only for this template) for the return value of the declared function handle.
+# Variables
+`${DATE}` calls a variable found in `<install dir of MEP>/Replacements/MEPV_DATE.m`
 
 
