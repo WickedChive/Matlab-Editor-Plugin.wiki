@@ -7,6 +7,13 @@ Also make sure that `feature.enableReplacements` is set to `true` (see [preferen
 I've delivered some basic templates for you as examples. You can either insert them via the Viewer (see [Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)) or typing the command directly e.g. `%THIS%`.
 
 # Quick Search
+<kbd>CTRL</kbd> + <kbd>SPACE</kbd> quick searches live templates when writing an command. When writing `%MYTEMPL` + <kbd>CTRL</kbd> + <kbd>SPACE</kbd> it will insert `%MYTEMPLATE` if exactly one template is found otherwise it will display matches in the command window like this 
+```Matlab
+    ======== found templates ========
+	    MYTEMPLATE_ONE
+	    MYTEMPLATE_TWO
+    =================================
+```
 
 
 # Viewer
