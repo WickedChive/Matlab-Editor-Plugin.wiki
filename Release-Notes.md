@@ -1,5 +1,14 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.00
+* enhancements
+  * [#15](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/15) live templates
+    * [#22](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/22) GUI
+    * [#25](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/25) quick search
+* fixes
+  * [#23](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/23) filestructure was not scrolling on selection update via keayboard
+  * [#24](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/24) bookarks was throwing errors when trying to open bookmarks for deleted files
+
 # V1638a
 * enhancements 
   * [#18](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/18) enabled multiple selection in Bookmarks
