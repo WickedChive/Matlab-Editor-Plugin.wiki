@@ -40,9 +40,10 @@ Open up the TemplateViewer (<kbd>CTRL</kbd> + <kbd>INSERT</kbd>) and press the "
 `%% FUNCHANDLEBEGIN` and `%% FUNCHANDLEEND` defines a function handle block. to work properly a function handle has to return a string (char).
 `$VAR_1$` defines a variable (only for this template) for the return value of the declared function handle.
 # Variables
-Variables are simple Matlab functions (they have to be executable to work properly). They also need to have exactly **one** input argument and **one** output argument as string (char)
-`${DATE}` calls a variable found in `<install dir of MEP>/Replacements/MEPV_DATE.m`
+Variables are simple Matlab functions (they have to be executable to work properly). They also need to have exactly **one** input argument and **one** output argument as string (char). 
+
 As example:
+`${DATE}` calls a variable found in `<install dir of MEP>/Replacements/MEPV_DATE.m`
 ```Matlab
     function txt = MESRV_DATE(txt)
     % returns date string as yyyy-mm-dd format
@@ -60,6 +61,12 @@ As example:
     if ~isempty(regexp(txt,expr,'once'))
         txt = regexprep(txt, expr, datestr(now,'yyyy-mm-dd'));
     end
-```    
+```
+You can even pass in variables when typing `%MYCOMMAND(VAR1)%`, all you have to do is extracting them as seen in `MEPV_REV.m`
+
+```Matlab
+expr = '\$\{(REV)\(?(\d*\.?\d*)\)?}'; % this will extract one variable passed in as ####.####
+m = regexp(txt,expr,'tokens','once');
+```
     
 
