@@ -32,5 +32,11 @@ Open up the TemplateViewer (<kbd>CTRL</kbd> + <kbd>INSERT</kbd>) and press the "
   %% custom variables inside this live templates
   var1 = $VAR_1$
 ```
+## Block Comment
+`%% MEPRBEGIN` and `%% MEPREND` are block comments, everything between these two lines will be ignored and not inserted.
+`% One line description here please.` the first line represents a short comment displayed in the LiveTemplateViewer to make it easier for you to find desired templates
+`% Tags:` defines a line to give the templates some tags to filter them in the LiveTemplateViewer
+## Function block
+`%% FUNCHANDLEBEGIN` and `%% FUNCHANDLEEND` defines a function handle block. to work properly a function handle has to return a string (char).
 
 
