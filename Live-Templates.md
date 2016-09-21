@@ -6,6 +6,9 @@ Also make sure that `feature.enableReplacements` is set to `true` (see [preferen
 # How to use Live Templates
 I've delivered some basic templates for you as examples. You can either insert them via the Viewer (see [Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)) or typing the command directly e.g. `%THIS%`.
 
+# Quick Search
+
+
 # Viewer
 The viewer is opened via <kbd>CTRL</kbd> + <kbd>INSERT</kbd> command. You can search by text, or by tags you've given.
 Pressing <kbd>Enter</kbd>, or the "Insert" button will insert text at cursor position in currently active editor.
