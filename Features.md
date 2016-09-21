@@ -1,6 +1,6 @@
 # Default Keyboard Shortcuts
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>V</kbd>: opens [ClipboardStack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
-* <kbd>CTRL</kbd> + <kbd>F12</kbd>: opens [FileStructureViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
+* <kbd>CTRL</kbd> + <kbd>F2</kbd>: opens [FileStructureViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F12</kbd>: opens : opens [BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
 (if <kbd>CTRL</kbd> + <kbd>F2</kbd> is default for bookmarks)
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>: Duplicates current line
