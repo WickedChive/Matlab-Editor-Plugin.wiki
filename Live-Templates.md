@@ -44,44 +44,21 @@ Variables are simple Matlab functions (they have to be executable to work proper
 `${DATE}` calls a variable found in `<install dir of MEP>/Replacements/MEPV_DATE.m`
 As example:
 ```Matlab
-    function txt = MEPV_REV(txt)
-    % Revision
-    %% EXAMPLES
-    %{
-    % %rev(3.4)% ->
-    %  txt = '${REV(3.4)}'
-    %  text = MESRV_REV(txt)
+    function txt = MESRV_DATE(txt)
+    % returns date string as yyyy-mm-dd format
+    %% VERSIONING
+    %             Author: Andreas Justin,
+    %      Creation date: 2014-06-11
+    %             Matlab: 8.3.0.532 (R2014a)
+    %  Required Products: -
     %
-    %  returns the following
-    %      text =
-    %      % V3.4 | 2014-06-16 | Andreas Justin      | Commentary
-    %      %
-    % %rev%
-    %  txt = '${REV}'
-    %  text = MESRV_REV(txt)
-    %  returns the following
-    %      text =
-    %      % V#.# | 2014-06-16 | Andreas Justin      | Commentary
-    %      %
-    %
-    %}
     %% REVISIONS
-    % V1.0 | 2014-06-12 | Andreas Justin      | Creation
+    % V1.0 | 2014-06-11 | Andreas Justin    | Ersterstellung
     %
-    expr = '\$\{(REV)\(?(\d*\.?\d*)\)?}';
-    m = regexp(txt,expr,'tokens','once');
-    if ~isempty(m) && ~isempty(m{1})
-        refNum = '#.#';
-        commentary = 'Commentary';
-        if ~isempty(m{2});
-            refNum = m{2};
-            if strcmp(refNum,'1.0'); commentary = 'Creation'; end
-        end
-        fieldAuthor = blanks(19);
-        nameAuthor = getenv('username');
-        fieldAuthor(1:numel(nameAuthor)) = nameAuthor;
-        newText = sprintf('%% V%s | %s | %s | %s\n%%', refNum, datestr(now,'yyyy-mm-dd'), fieldAuthor, commentary);
-        txt = regexprep(txt, expr, newText);
+    % See also MESRV_DATUM
+    expr = '\$\{(DATE|DATUM)\}';
+    if ~isempty(regexp(txt,expr,'once'))
+        txt = regexprep(txt, expr, datestr(now,'yyyy-mm-dd'));
     end
 ```    
     
