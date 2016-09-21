@@ -61,3 +61,6 @@ add your function to the callbackstack:
      ea = at.justin.matlab.EditorApp.getInstance();
      ea.addMatlabCallback('MyKeyReleaseFunction');
 ```
+
+# Live Templates
+Follow [this link](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Tempaltes)
