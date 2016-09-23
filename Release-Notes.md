@@ -1,5 +1,11 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.01
+* fixes
+  * [#26](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/26) renaming license.txt to MEP_license.txt
+  * [#27](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/27) returning correct version string
+  * [#28](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/28) fixing evaluation of function handles and %%
+
 # V1.00
 * enhancements
   * [#15](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/15) live templates
