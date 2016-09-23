@@ -5,7 +5,7 @@
 (if <kbd>CTRL</kbd> + <kbd>F2</kbd> is default for bookmarks)
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>: Duplicates current line
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>: Deletes current line
-* <kbd>CTRL</kbd> + <kbd>INSERT</kbd>: [LiveTemplatesViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)
+* <kbd>ALT</kbd> + <kbd>INSERT</kbd>: [LiveTemplatesViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)
 * <kbd>CTRL</kbd> + <kbd>SPACE</kbd>: [quick searches](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#quick-search) live templates
 
 # Duplicate or Remove current line
