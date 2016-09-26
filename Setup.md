@@ -66,7 +66,7 @@ create `MyKeyReleaseFunction.m` in Matlab's search path
 ```
 after that go to your `startup.m` file and add this line 
 ```Matlab
-    ea = at.justin.matlab.EditorApp.getInstance();
+    ea = at.justin.matlab.editor.EditorApp.getInstance();
     ea.addMatlabCallback('MyKeyReleaseFunction');
 ```
 
