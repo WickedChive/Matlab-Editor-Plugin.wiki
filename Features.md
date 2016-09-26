@@ -73,7 +73,7 @@ create a Matlab function e.g. `MyKeyReleaseFunction`
 add your function to the callbackstack:
 
 ```Matlab
-     ea = at.justin.matlab.EditorApp.getInstance();
+     ea = at.justin.matlab.editor.EditorApp.getInstance();
      ea.addMatlabCallback('MyKeyReleaseFunction');
 ```
 
