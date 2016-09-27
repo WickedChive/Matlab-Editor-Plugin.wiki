@@ -30,9 +30,10 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 make sure to add matconsolectl before MEP)
   * if there is no javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt`
 * restart Matlab (if static path was chosen)
+* continue with the sections below
 
 ## Modifying Matlab's startup
-Add the following to `startup.m`
+If you want to start this plugin on every startup of Matlab you have to modify `startup.m`. Add the following:
 ```Matlab
     at.justin.matlab.Start.start('<path>/CustomProps.properties', ...
                                  '<path>/DefaultProps.properties');
