@@ -13,7 +13,7 @@
 
 * red means location is invalid either one or both `*.jar` files or `javaclasspath.txt` is not found.
 * browse to the location of `*.jar` files, or the `javaclasspath.txt`
-  * if there is no `javaclasspath.txt` type `winopen(prefdir)` and create a `javaclasspath.txt` file
+  * if there is no `javaclasspath.txt` type `winopen(prefdir)` and create a `javaclasspath.txt` file ([Matlab Help])(https://de.mathworks.com/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065).
 * choose an installation directory for MEP
 
 ### What it does
