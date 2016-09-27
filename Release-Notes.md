@@ -1,5 +1,16 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.03
+* fixes
+  * [#31](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/31) CommandWindow.insertTextAtPos is now on EDT
+  * [#29](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/29) leading whitespaces are no longer trimmed on live templates
+  * [#26](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/26) displaying correct license info in preference window
+  * renamed function names of variables
+* features
+  * added KeyEventWrapper to prevent copy 'n' paste code for custom keyboard hotkeys
+* other
+  * added some basic documentation for EditorWrapper
+
 # V1.01
 * fixes
   * [#26](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/26) renaming license.txt to MEP_license.txt
