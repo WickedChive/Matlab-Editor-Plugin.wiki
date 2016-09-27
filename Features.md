@@ -48,26 +48,27 @@ Editing matlab source code outside of matlab (e.g. notepad, or any version contr
 create a Matlab function e.g. `MyKeyReleaseFunction`
 
 ```Matlab
-     function out = MyKeyReleaseFunction(keyEvent)
-     if nargin == 0; out = []; return; end
-     % this is necessary, the first thing happen is trying find out whether 
-     % the passed function is a valid matlab function or not
-     ctrlFlag = keyEvent.isControlDown;
-     shiftFlag = keyEvent.isShiftDown;
-     altFlag = keyEvent.isAltDown;
-     ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
-     ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
-     ctrlOnlyFlag = ctrlFlag && ~shiftFlag && ~altFlag;
-     altOnlyFlag = ~ctrlFlag && ~shiftFlag && altFlag;
+        function out = MyKeyReleaseFunction(keyEvent)
+        if nargin == 0; out = []; return; end
+        % this is necessary, the first thing happen is trying find out whether 
+        % the passed function is a valid matlab function or not
+        import at.justin.matlab.editor.*
+        ctrlFlag = KeyEventWrapper.ctrlFlag(keyEvent);
+        shiftFlag = KeyEventWrapper.shiftFlag(keyEvent);
+        altFlag = KeyEventWrapper.altFlag(keyEvent);
+        ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
+        ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
+        ctrlOnlyFlag = KeyEventWrapper.ctrlOnlyFlag(keyEvent);
+        shiftOnlyFlag = KeyEventWrapper.shiftOnlyFlag(keyEvent);
+        altOnlyFlag = KeyEventWrapper.altOnlyFlag(keyEvent);
 
-     srcString = keyEvent.getSource.getClass.toString;
-     isEditor = srcString.endsWith('EditorSyntaxTextPane');
-     isCmdWin = srcString.endsWith('XCmdWndView');
+        isEditor = KeyEventWrapper.isEditor(keyEvent);
+        isCmdWin = KeyEventWrapper.isCmdWin(keyEvent);
      
-     if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
-         fprintf('ALT + INSERT\n')
-         out = 1;
-     end
+        if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
+            fprintf('ALT + INSERT\n')
+            out = 1;
+        end
 ```
 
 add your function to the callbackstack:
