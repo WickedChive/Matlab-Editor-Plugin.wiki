@@ -28,7 +28,7 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 * Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files 
   * optionally you can add them dynamically with `javaaddpath('C:\Programme\Matlab\MEP\*.jar')`, just 
 make sure to add matconsolectl before MEP)
-  * if there is no javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt`
+  * if there is no javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065))
 * restart Matlab (if static path was chosen)
 * continue with the sections below
 
