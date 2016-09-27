@@ -22,17 +22,13 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 ## Manual Installation
 * Copy both jar files to desired location. e.g.: `C:\Programme\Matlab\MEP\`
 * Open `MEP_*.jar` with any archive viewer (e.g. 7zip).
-* copy `DefaultProps.properties` from properties folder and insert it in the same folder as the `*.jar` files.
-* copy `DefaultProps.properties` and rename it to `CustomProps.properties`.
-* to enable live templates follow the instructions found [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#setup)
-* Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files (optionally you can add them dynamically, just 
+  * copy `DefaultProps.properties` from properties folder and insert it in the same folder as the `*.jar` files.
+  * copy `DefaultProps.properties` and rename it to `CustomProps.properties`.
+  * to enable live templates follow the instructions found [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#setup)
+* Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files 
+  * optionally you can add them dynamically with `javaaddpath('C:\Programme\Matlab\MEP\*.jar')`, just 
 make sure to add matconsolectl before MEP)
   * if there is no javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt`
-```
-    C:\Programme\Matlab\MEP\matconsolectl-4.4.2.jar
-    C:\Programme\Matlab\MEP\MEP_#####.jar
-```
-
 * restart Matlab (if static path was chosen)
 
 ## Modifying Matlab's startup
