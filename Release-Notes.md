@@ -7,7 +7,7 @@
   * [#26](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/26) displaying correct license info in preference window
   * renamed function names of variables
 * features
-  * added KeyEventWrapper to prevent copy 'n' paste code for custom keyboard hotkeys
+  * added [KeyEventWrapper](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/src/at/justin/matlab/editor/KeyEventWrapper.java) to prevent copy 'n' paste code for custom keyboard hotkeys
 * other
   * added some basic documentation for EditorWrapper
 
