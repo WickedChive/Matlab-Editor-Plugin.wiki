@@ -1,5 +1,14 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.04
+* fixes
+  * fixed an issue where `%template%` wouldn't insert LiveTempaltes
+  * clipboardstack issue displaying wrong string
+  * KeyReleaseHandler was interfeering with copy action
+* Other
+  * quick search replaces action directly if only one live template is found
+  * [#32](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/32) properties are stored in alphabetical order
+
 # V1.03
 * fixes
   * [#31](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/31) CommandWindow.insertTextAtPos is now on EDT
