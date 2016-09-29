@@ -1,5 +1,9 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.05
+* fixes
+  * [#33](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/33) ctrlc was blocked, and couldn't stop any execution
+
 # V1.04
 * fixes
   * fixed an issue where `%template%` wouldn't insert LiveTempaltes
