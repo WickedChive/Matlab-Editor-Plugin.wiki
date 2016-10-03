@@ -1,4 +1,8 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
+# V1.06
+* other
+  * removed cmd win callbacks
+  * fixed: changing Install.getVersion introduced a bug in MetaClass
 
 # V1.05
 * fixes
