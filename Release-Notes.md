@@ -1,4 +1,16 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
+# V1.07
+* enhancements
+  * [#35](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/35): every MEP-GUI will be closed on losing focus
+  * [#36](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/36): previously entered search text will be omitted
+  * [#37](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/37): the first entry will always be selected when searching
+  * [#43](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/43): custom callbacks use keybindings instead of keylisteners (@ [#42](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/42))
+* features
+  * introduced <kbd>SHIFT</kbd> + <kbd>F9</kbd> to evaluate current line ([#38](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/38), [#39](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/39))
+* fixes
+  * [#40](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/40): entering "%" multiple times no longer throws errors
+  * [#44](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/44): no more errors are thrown if bookmarks.property is empty 
+
 # V1.06
 * other
   * removed cmd win callbacks
