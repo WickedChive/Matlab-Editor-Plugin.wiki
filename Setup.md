@@ -46,28 +46,20 @@ create `MyKeyReleaseFunction.m` in Matlab's search path
         if nargin == 0; out = []; return; end
         % this is necessary, the first thing happen is trying find out whether 
         % the passed function is a valid matlab function or not
-        import at.justin.matlab.editor.*
-        ctrlFlag = KeyEventWrapper.ctrlFlag(keyEvent);
-        shiftFlag = KeyEventWrapper.shiftFlag(keyEvent);
-        altFlag = KeyEventWrapper.altFlag(keyEvent);
-        ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
-        ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
-        ctrlOnlyFlag = KeyEventWrapper.ctrlOnlyFlag(keyEvent);
-        shiftOnlyFlag = KeyEventWrapper.shiftOnlyFlag(keyEvent);
-        altOnlyFlag = KeyEventWrapper.altOnlyFlag(keyEvent);
-
-        isEditor = KeyEventWrapper.isEditor(keyEvent);
-        isCmdWin = KeyEventWrapper.isCmdWin(keyEvent);
-     
-        if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
-            fprintf('ALT + INSERT\n')
-            out = 1;
-        end
+        fprintf('ALT + INSERT\n')
+        out = 1;
 ```
 after that go to your `startup.m` file and add this line 
 ```Matlab
-    ea = at.justin.matlab.editor.EditorApp.getInstance();
-    ea.addMatlabCallback('MyKeyReleaseFunction');
+    import at.justin.matlab.util.*;
+    import at.justin.matlab.editor.*;
+
+        ctrl = true;
+        shift = true;
+        alt = true;
+
+        ks_MyKeyReleaseFunction = KeyStrokeUtil.getKeyStroke(java.awt.event.KeyEvent.VK_C, ~ctrl, ~shift, alt, false);
+        EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
 
 Now it (`startup.m`) should look like this:
