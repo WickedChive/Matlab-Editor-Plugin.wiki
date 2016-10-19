@@ -42,7 +42,7 @@ If you want to start this plugin on every startup of Matlab you have to modify `
 ## Creating custom key press callbacks in editor
 create `MyKeyReleaseFunction.m` in Matlab's search path
  ```Matlab
-    function out = MyKeyReleaseFunction(keyEvent)
+    function out = MyKeyReleaseFunction(actionEvent)
         if nargin == 0; out = []; return; end
         % this is necessary, the first thing happen is trying find out whether 
         % the passed function is a valid matlab function or not
@@ -54,12 +54,12 @@ after that go to your `startup.m` file and add this line
     import at.justin.matlab.util.*;
     import at.justin.matlab.editor.*;
 
-        ctrl = true;
-        shift = true;
-        alt = true;
+    ctrl = true;
+    shift = true;
+    alt = true;
 
-        ks_MyKeyReleaseFunction = KeyStrokeUtil.getKeyStroke(java.awt.event.KeyEvent.VK_C, ~ctrl, ~shift, alt, false);
-        EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
+    ks_MyKeyReleaseFunction = KeyStrokeUtil.getKeyStroke(java.awt.event.KeyEvent.VK_INSERT, ~ctrl, ~shift, alt, false);
+    EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
 
 Now it (`startup.m`) should look like this:
@@ -69,6 +69,7 @@ Now it (`startup.m`) should look like this:
     ea = at.justin.matlab.EditorApp.getInstance();
     ea.addMatlabCallback('MyKeyReleaseFunction');
 ```
+For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
 
 # Uninstall
 * Type `edit javaclasspath.txt` and remove the lines containing `MEP_*.jar` and `matconsolect*.jar`.
