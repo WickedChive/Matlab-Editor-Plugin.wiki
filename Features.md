@@ -45,39 +45,8 @@ E.g.: <kbd>CTRL</kbd> + <kbd>F2</kbd> (default) will toggle bookmarks in editor 
 ## FYI
 Editing matlab source code outside of matlab (e.g. notepad, or any version control system like git) will not update bookmarks and might render them useless.
 
-# Custom keyrelease functions
-create a Matlab function e.g. `MyKeyReleaseFunction`
-
-```Matlab
-        function out = MyKeyReleaseFunction(keyEvent)
-        if nargin == 0; out = []; return; end
-        % this is necessary, the first thing happen is trying find out whether 
-        % the passed function is a valid matlab function or not
-        import at.justin.matlab.editor.*
-        ctrlFlag = KeyEventWrapper.ctrlFlag(keyEvent);
-        shiftFlag = KeyEventWrapper.shiftFlag(keyEvent);
-        altFlag = KeyEventWrapper.altFlag(keyEvent);
-        ctrlShiftFlag = ctrlFlag && shiftFlag && ~altFlag;
-        ctrlShiftAltFlag = ctrlFlag && shiftFlag && altFlag;
-        ctrlOnlyFlag = KeyEventWrapper.ctrlOnlyFlag(keyEvent);
-        shiftOnlyFlag = KeyEventWrapper.shiftOnlyFlag(keyEvent);
-        altOnlyFlag = KeyEventWrapper.altOnlyFlag(keyEvent);
-
-        isEditor = KeyEventWrapper.isEditor(keyEvent);
-        isCmdWin = KeyEventWrapper.isCmdWin(keyEvent);
-     
-        if altOnlyFlag && evnt.getKeyCode == evnt.VK_INSERT
-            fprintf('ALT + INSERT\n')
-            out = 1;
-        end
-```
-
-add your function to the callbackstack:
-
-```Matlab
-     ea = at.justin.matlab.editor.EditorApp.getInstance();
-     ea.addMatlabCallback('MyKeyReleaseFunction');
-```
+# Custom key-release functions
+follow this link: [Custom key-release](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
 
 # Live Templates
 Follow [this link](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates)
