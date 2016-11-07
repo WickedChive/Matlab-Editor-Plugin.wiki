@@ -66,8 +66,16 @@ Now it (`startup.m`) should look like this:
 ```Matlab
     at.justin.matlab.Start.start('<path>/CustomProps.properties', ...
                                  '<path>/DefaultProps.properties');
-    ea = at.justin.matlab.EditorApp.getInstance();
-    ea.addMatlabCallback('MyKeyReleaseFunction');
+
+    import at.justin.matlab.util.*;
+    import at.justin.matlab.editor.*;
+
+    ctrl = true;
+    shift = true;
+    alt = true;
+
+    ks_MyKeyReleaseFunction = KeyStrokeUtil.getKeyStroke(java.awt.event.KeyEvent.VK_INSERT, ~ctrl, ~shift, alt, false);
+    EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
 For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
 
