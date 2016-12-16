@@ -19,4 +19,4 @@
   * [Release Notes](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Release-Notes)
 * [Known problems/bugs](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 * [API-EditorWrapper](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/src/at/justin/matlab/editor/EditorWrapper.java)
-* [Problems and fixes] (https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Problems-and-fixes)
+* [Workarounds] (https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Workarounds)
