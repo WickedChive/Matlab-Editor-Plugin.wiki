@@ -1,4 +1,9 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
+# V1.09
+* fixes
+  * [#51](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/51)?: should fix the startup error (i forgot to upload V1.08 after trying this for a few months now)
+  * [#52](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/52): <kbd>CTRL</kbd>+<kbd>C</kbd> was directly linked with `feature.enableClipboardStack` 
+
 # V1.07
 * enhancements
   * [#35](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/35): every MEP-GUI will be closed on losing focus
