@@ -1,4 +1,9 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
+# V1.10
+* fixes
+  * [#51](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/51): should fix the startup error linked with a matlab splashscreen freeze
+  * [#53](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/53): `isPublicUser` set to `true`
+
 # V1.09
 * fixes
   * [#51](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/51)?: should fix the startup error (i forgot to upload V1.08 after trying this for a few months now)
