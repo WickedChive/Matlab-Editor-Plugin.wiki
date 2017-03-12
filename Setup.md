@@ -5,7 +5,7 @@
  > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
 
 # Installation
-* download the jar files from the latest release ([V1.01](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
+* download the jar files from the latest release ([V1.10](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
 * execute `MEP_V####.jar` or follow the [Manual Installation](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#manual-installation)
 
 ## Installer
