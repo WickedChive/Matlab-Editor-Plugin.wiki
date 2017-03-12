@@ -1,5 +1,5 @@
 # General
-* you need Matlab, at least 2014a (i only tried from 2014a to 2017a_pre)
+* you need Matlab, at least 2017a (may work with older versions, the closer to 2017a the higher the probability it'll work)
 * you need to download the matconsolectl package here https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.4.2 (is included in [download](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases) page).
 
  > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
