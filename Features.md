@@ -16,6 +16,9 @@ to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D<
 when switching files in matlab the detail viewer will be updated automatically. Changing the state of the Checkbox (see image) will automatically toggle this behavior.
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
 
+# Auto Switch Current Folder (V1.11)
+when switching files in matlab the current folder will be updated automatically
+
 # File Structure 
 Opened via <kbd>CTRL</kbd> + <kbd>F12</kbd>, showing either sections or functions, pressing <kbd>CTRL</kbd> +  <kbd>R</kbd> toggles regex search.
  <kbd>DOUBLE LMB</kbd> or <kbd>ENTER</kbd> will jump to that line and will close the window. <kbd>ESC</kbd> will exit without jumping to any line.
