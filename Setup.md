@@ -1,8 +1,8 @@
 # General
 * you need Matlab, at least 2017a (may work with older versions, the closer to 2017a the higher the probability it'll work)
 * you need to download the matconsolectl package here https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.4.2 (is included in [download](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases) page).
-
  > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
+* the package will/is change/changed in Version 1.11 from `at.justin.matlab` to `at.mep`
 
 # Installation
 * download the jar files from the latest release ([V1.10](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
