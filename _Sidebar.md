@@ -21,5 +21,5 @@
 * API
   * [EditorWrapper](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/src/at/justin/matlab/editor/EditorWrapper.java)
   * [Settings](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/src/at/justin/matlab/prefs/Settings.java)
-* [Workarounds] (https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Workarounds)
-* [Dependencies] (https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Dependencies)
+* [Workarounds](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Workarounds)
+* [Dependencies](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Dependencies)
