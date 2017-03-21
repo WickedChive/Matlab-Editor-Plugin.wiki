@@ -1,7 +1,7 @@
-Welcome to the Matlab-Editor-Plugin wiki!
+## Welcome to the Matlab-Editor-Plugin wiki!
 
-## What does it do?
-It'll add following features to Matlab and the editor:
+In short, it will mess around with Matlabs Editor:
+
 * **Auto-Detail-Viewer**: updates the detailviewer of matlab if active editor has changed
 * **Auto-Switch-Current-Folder**: changes currentfolder if active editor has changed
 * **KeyPressListener**: executes custom Matlab functions on keypress passed in by the user beforehand
