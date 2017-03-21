@@ -2,7 +2,7 @@
 * you need Matlab, at least 2017a (may work with older versions, the closer to 2017a the higher the probability it'll work)
 * you need to download the matconsolectl package here https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.4.2 (is included in [download](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases) page).
  > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
-* the package will/is change/changed in Version 1.11 from `at.justin.matlab` to `at.mep`
+* the package was changed in Version 1.11 from `at.justin.matlab` to `at.mep`
 
 # Installation
 * download the jar files from the latest release ([V1.10](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
@@ -35,8 +35,8 @@ make sure to add matconsolectl before MEP)
 ## Modifying Matlab's startup
 If you want to start this plugin on every startup of Matlab you have to modify `startup.m`. Add the following:
 ```Matlab
-    at.justin.matlab.Start.start('<path>/CustomProps.properties', ...
-                                 '<path>/DefaultProps.properties');
+    at.mep.Start.start('<path>/CustomProps.properties', ...
+                       '<path>/DefaultProps.properties');
 ```
 
 ## Creating custom key press callbacks in editor
@@ -51,8 +51,8 @@ create `MyKeyReleaseFunction.m` in Matlab's search path
 ```
 after that go to your `startup.m` file and add this line 
 ```Matlab
-    import at.justin.matlab.util.*;
-    import at.justin.matlab.editor.*;
+    import at.mep.util.*;
+    import at.mep.editor.*;
 
     ctrl = true;
     shift = true;
@@ -64,11 +64,11 @@ after that go to your `startup.m` file and add this line
 
 Now it (`startup.m`) should look like this:
 ```Matlab
-    at.justin.matlab.Start.start('<path>/CustomProps.properties', ...
+    at.mep.Start.start('<path>/CustomProps.properties', ...
                                  '<path>/DefaultProps.properties');
 
-    import at.justin.matlab.util.*;
-    import at.justin.matlab.editor.*;
+    import at.mep.util.*;
+    import at.mep.editor.*;
 
     ctrl = true;
     shift = true;
