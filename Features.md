@@ -17,7 +17,7 @@ when switching files in matlab the detail viewer will be updated automatically. 
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
 
 # Auto Switch Current Folder
-when switching files in matlab the current folder will be updated automatically. (https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) (see image in previous section) will automatically toggle this behavior.
+when switching files in matlab the current folder will be updated automatically. ![gfA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) (see image in previous section) will automatically toggle this behavior.
 
 # File Structure 
 Opened via <kbd>CTRL</kbd> + <kbd>F12</kbd>, showing either sections or functions, pressing <kbd>CTRL</kbd> +  <kbd>R</kbd> toggles regex search.
