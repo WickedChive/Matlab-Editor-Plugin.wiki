@@ -13,11 +13,11 @@
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
 
 # Auto Detail Viewer
-when switching files in matlab the detail viewer will be updated automatically. Changing the state of the Checkbox (see image first icon) will automatically toggle this behavior.
+when switching files in matlab the detail viewer will be updated automatically. Changing the state of ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) (see image) will automatically toggle this behavior.
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
 
 # Auto Switch Current Folder
-when switching files in matlab the current folder will be updated automatically. Changing the state of the Checkbox (see image in previous section second icon) will automatically toggle this behavior.
+when switching files in matlab the current folder will be updated automatically. (https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) (see image in previous section) will automatically toggle this behavior.
 
 # File Structure 
 Opened via <kbd>CTRL</kbd> + <kbd>F12</kbd>, showing either sections or functions, pressing <kbd>CTRL</kbd> +  <kbd>R</kbd> toggles regex search.
