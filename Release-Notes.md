@@ -1,4 +1,13 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
+# V1.12
+* fixes
+   * [#71](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/71): ClipboardStack works in command window
+   * [#76](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/76): fixed type selection in FileStructure
+
+* enhancements
+   * [#72](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/72): insert from clipboardstack adds text to system clipboard
+   * [#74](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/74): added a way to toggle AutoSwitchCurrentFolder like AutoDetailViewer
+
 # V1.11
 * fixes
   * [#58](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/58): delete current line should jump next line
@@ -12,7 +21,6 @@
   * [#70](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/70): filestructure protected and meta access for methods  
   * [#66](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/66): AutoSwitchCurrentFolder
  
-
 # V1.10
 * fixes
   * [#51](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/51): should fix the startup error linked with a matlab splashscreen freeze
