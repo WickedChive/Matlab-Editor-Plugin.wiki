@@ -78,6 +78,7 @@ Now it (`startup.m`) should look like this:
     EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
 For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
+* I strongly advise you not to debug these function via keyboard command (matlab will most likely freeze). Instead call it from command line. If you need access to `actionEvent` use `assignin('base','actionEvent',actionEvent)`
 
 # Uninstall
 * Type `edit javaclasspath.txt` and remove the lines containing `MEP_*.jar` and `matconsolect*.jar`.
