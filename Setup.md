@@ -64,8 +64,8 @@ after that go to your `startup.m` file and add this line
 
 Now it (`startup.m`) should look like this:
 ```Matlab
-    at.mep.Start.start('<path>/CustomProps.properties', ...
-                                 '<path>/DefaultProps.properties');
+    at.mep.Start.start('C:/.../CustomProps.properties', ...
+                       'C:/.../DefaultProps.properties');
 
     import at.mep.util.*;
     import at.mep.editor.*;
