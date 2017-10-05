@@ -35,8 +35,8 @@ make sure to add matconsolectl before MEP)
 ## Modifying Matlab's startup
 If you want to start this plugin on every startup of Matlab you have to modify `startup.m`. Add the following:
 ```Matlab
-    at.mep.Start.start('<path>/CustomProps.properties', ...
-                       '<path>/DefaultProps.properties');
+    at.mep.Start.start('C:/.../CustomProps.properties', ...
+                       'C:/.../DefaultProps.properties');
 ```
 
 ## Creating custom key press callbacks in editor
