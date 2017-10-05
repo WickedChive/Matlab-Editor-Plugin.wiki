@@ -46,9 +46,12 @@ create `MyKeyReleaseFunction.m` in Matlab's search path
         if nargin == 0; out = []; return; end
         % this is necessary, the first thing happen is trying find out whether 
         % the passed function is a valid matlab function or not
+        % assignin('base','actionEvent',actionEvent)
         fprintf('ALT + INSERT\n')
         out = 1;
 ```
+* I strongly advise you not to debug these functions via keyboard command (matlab will most likely freeze). Instead call it from command line. If you need access to `actionEvent` use `assignin('base','actionEvent',actionEvent)`
+
 after that go to your `startup.m` file and add this line 
 ```Matlab
     import at.mep.util.*;
@@ -78,7 +81,6 @@ Now it (`startup.m`) should look like this:
     EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
 For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
-* I strongly advise you not to debug these functions via keyboard command (matlab will most likely freeze). Instead call it from command line. If you need access to `actionEvent` use `assignin('base','actionEvent',actionEvent)`
 
 # Uninstall
 * Type `edit javaclasspath.txt` and remove the lines containing `MEP_*.jar` and `matconsolect*.jar`.
