@@ -48,6 +48,11 @@ E.g.: <kbd>CTRL</kbd> + <kbd>F2</kbd> (default) will toggle bookmarks in editor 
 ## FYI
 Editing matlab source code outside of matlab (e.g. notepad, or any version control system like git) will not update bookmarks and might render them useless.
 
+
+# Recently closed editor
+With <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd> you can access the recently closed editors to reopen them.
+![RecentlyClosed](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/RecentlyClosed.PNG)
+
 # Custom key-release functions
 follow this link: [Custom key-release](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
 
