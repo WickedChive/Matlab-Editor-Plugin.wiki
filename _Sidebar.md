@@ -12,6 +12,7 @@
   * [Clipboard Stack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
   * [Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#preferences)
   * [Bookamrks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
+  * [Recently Closed Editor](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#recently-closed-editor)
   * [Custom KeyCombinations](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
   * [Live Templates](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates)
   * [Planned Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
