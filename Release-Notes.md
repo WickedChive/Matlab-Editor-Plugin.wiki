@@ -1,4 +1,16 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
+# V1.18
+* fixes
+   * minor fixes (e.g.: [#83](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/83), [#88](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/88), [#89](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/89), Meta access)
+
+* enhancements
+   * revamped FileStructure (no Meta Class - faster)
+     * [#34](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/34) now listing properties and inherited methods 
+   * [#10](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/10) most keyboards can be changed now  
+   * [#47](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/47) recently closed editor can now be restored with <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>
+   * ClipboardStack colorizes comments green
+ 
+
 # V1.12
 * fixes
    * [#71](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/71): ClipboardStack works in command window
