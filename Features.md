@@ -1,8 +1,7 @@
 # Default Keyboard Shortcuts
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>V</kbd>: opens [ClipboardStack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
-* <kbd>CTRL</kbd> + <kbd>F2</kbd>: opens [FileStructureViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
-* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F12</kbd>: opens : opens [BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
-(if <kbd>CTRL</kbd> + <kbd>F2</kbd> is default for bookmarks)
+* <kbd>CTRL</kbd> + <kbd>F12</kbd>: opens [FileStructureViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
+* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F2</kbd>: opens [BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>: Duplicates current line
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>: Deletes current line
 * <kbd>ALT</kbd> + <kbd>INSERT</kbd>: [LiveTemplatesViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)
@@ -42,9 +41,9 @@ Pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>V</kbd> willopen up the windo
 ![Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Preferences.PNG)
 
 # Bookmarks
-Every `Bookmark` added will be stored in the BookmarksViewer. Pressing `<BOOKMARK SHORTCUT> (<kbd>SHIFT</kbd> toggled) will open up the window. 
-E.g.: <kbd>CTRL</kbd> + <kbd>F2</kbd> (default) will toggle bookmarks in editor so <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F2</kbd> will open BookmarksViewer. <kbd>ESC</kbd> will exit the window. Bookmarks are stored and will be restored if an Editor or Matlab has been closed and opened again.
+Every `Bookmark` added will be stored in the BookmarksViewer. <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F2</kbd> will open BookmarksViewer. <kbd>ESC</kbd> will exit the window. Bookmarks are stored and will be restored if an Editor or Matlab has been closed and opened again.
 ![BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Bookmarks.PNG)
+* **MAKE SURE** that you've removed Matlab's shortcut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`), and set desired shortcut in `.properties` file
 ## FYI
 Editing matlab source code outside of matlab (e.g. notepad, or any version control system like git) will not update bookmarks and might render them useless.
 
