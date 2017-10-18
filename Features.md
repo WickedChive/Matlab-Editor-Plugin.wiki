@@ -11,6 +11,9 @@
 # Duplicate or Remove current line
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
 
+# Navigation History
+Every click, every editor opened will be added to a stack. If you have a 5-Button Mouse you can use the forward and backward button to move through your navigation history. On default 50 locations will be stored.
+
 # Execute current lines
 with <kbd>SHIFT</kbd> + <kbd>F9</kbd> you can execute the line(s) the cursor is currently on w/o selecting the whole line.
 e.g.; (| == cursor)
