@@ -11,6 +11,15 @@
 # Duplicate or Remove current line
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
 
+# Execute current lines
+with <kbd>SHIFT</kbd> + <kbd>F9</kbd> you can execute the line(s) the cursor is currently on w/o selecting the whole line.
+e.g.; (| == cursor)
+``` Matlab
+% My Script
+a = 1; |
+```
+if you press <kbd>F9</kbd> nothing would happen, with <kbd>SHIFT</kbd> + <kbd>F9</kbd> it would select `a = 1;` and execute the selection.
+
 # Auto Detail Viewer
 when switching files in matlab the detail viewer will be updated automatically. Changing the state of ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) (see image) will automatically toggle this behavior.
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
