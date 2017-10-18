@@ -1,6 +1,6 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
-# V1.19
+# V1.20
 * fixes
   * [#92](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/92) added filestructure support for up to R2014a
   * [#78](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/78), [#77](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/77) filestructure now gets updated on every editor change, not depending on section change
