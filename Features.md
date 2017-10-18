@@ -16,7 +16,7 @@ Every click, every editor opened will be added to a stack. If you have a 5-Butto
 
 # Execute current lines
 with <kbd>SHIFT</kbd> + <kbd>F9</kbd> you can execute the line(s) the cursor is currently on w/o selecting the whole line.
-e.g.; (| == cursor)
+e.g.; (`| == cursor`)
 ``` Matlab
 % My Script
 a = 1; |
