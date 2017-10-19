@@ -2,7 +2,7 @@
 
 # V1.21
 * fixes
-  * [#92](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/92) added filestructure support for up to R2014a
+  * [#92](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/92) added filestructure support up to R2014a
   * [#78](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/78), [#77](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/77) filestructure now gets updated on every editor change, not depending on section change
   * [#57](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/57) User has to remove Set/Clear Bookmarks from shortcut and allow map to override this behavior
   * [#45](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/45) not an issue anymore, since keyrelease is only for certain types of keys (e.g. live templates)
