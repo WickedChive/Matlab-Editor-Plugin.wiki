@@ -1,11 +1,12 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
-# V1.20
+# V1.21
 * fixes
   * [#92](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/92) added filestructure support for up to R2014a
   * [#78](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/78), [#77](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/77) filestructure now gets updated on every editor change, not depending on section change
   * [#57](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/57) User has to remove Set/Clear Bookmarks from shortcut and allow map to override this behavior
   * [#45](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/45) not an issue anymore, since keyrelease is only for certain types of keys (e.g. live templates)
+  * livescripts should cause less trouble
 * enhancements
   * [#63](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/63) navigation history is now implemented
   * [#10](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/10) all keyboard shortcuts can be changed now
