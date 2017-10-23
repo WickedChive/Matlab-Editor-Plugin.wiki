@@ -5,7 +5,7 @@
 * the package was changed in Version 1.11 from `at.justin.matlab` to `at.mep`
 
 # Installation
-* download the jar files from the latest release ([V1.13](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
+* download the jar files from the latest release ([V1.21](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
 * execute `MEP_V####.jar` or follow the [Manual Installation](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#manual-installation)
 
 ## Installer
