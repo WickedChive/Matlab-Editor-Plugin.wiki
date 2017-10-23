@@ -4,5 +4,6 @@
     * try restarting Matlab
 * Matlab won't start after Installing MEP (static path)
     * try adding `pause(10)` `in startup.m` before starting MEP ([#51](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/51))
+    * make sure that `MEP_*.jar` is before `matconsolectl*.jar` in `javaclasspath.txt` and also if you type `javaclasspath`
 * Matlab is freezing when debugging [Custom Keypress Callbacks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor) or [Variables for LiveTemplates](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#variables)
   * I strongly advise you not to debug these functions via keyboard command. Instead call it from command line. If you need access to `actionEvent` use `assignin('base','actionEvent',actionEvent)`
