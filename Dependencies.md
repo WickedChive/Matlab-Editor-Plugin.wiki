@@ -2,5 +2,5 @@
 * [matconsolectl-4.4.2](https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.4.2)
 
 # Packages included within Matlab
-(only tested 2016b, 2017a)
-* `<MatlabInstallDir>/R2017ap/java`
+(only tested R2014a, R2016b, R2017a, R2017b)
+* `<MatlabInstallDir>/R2017b/java`
