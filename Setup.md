@@ -31,6 +31,7 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 make sure to add matconsolectl before MEP)
   * **if there is no** javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065))
 * **Manually remove** Matlab's short cut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`), and set desired short cut in `.properties` file
+  * the removal might not be necessary, on some systems it conflicts with MEP and shortcut won't work and on some systems it just works)
 * restart Matlab (if static path was chosen)
 * continue with the sections below
 
