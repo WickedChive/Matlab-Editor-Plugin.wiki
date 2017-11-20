@@ -8,6 +8,7 @@
 * [Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features)
   * [Default Keyboard Shortcuts](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#default-keyboard-shortcuts)
   * [Auto Detail Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#auto-detail-viewer)
+  * [VarDiff](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#vardiff)
   * [Duplicate/Delete Lines](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#duplicate-or-remove-current-line)
   * [Navigation History](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#navigation-history)
   * [Execute current lines](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#execute-current-lines)
