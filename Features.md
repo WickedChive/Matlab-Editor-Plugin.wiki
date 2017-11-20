@@ -34,6 +34,8 @@ when switching files in matlab the current folder will be updated automatically.
 # VarDiff
 [original implementation](http://de.mathworks.com/matlabcentral/fileexchange/64897-vardiff)
 Compares two Variables in Workspace
+![vardiff_context](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/Vardiff_context.png)
+![vardiff_comp](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/Vardiff_comp.png)
 
 # File Structure 
 Opened via <kbd>CTRL</kbd> + <kbd>F12</kbd>, showing either sections or functions, pressing <kbd>CTRL</kbd> +  <kbd>R</kbd> toggles regex search.
