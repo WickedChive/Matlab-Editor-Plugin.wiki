@@ -1,5 +1,9 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.22
+* enhancements
+  * added vardiff in context menu to compare two variables in workbookbrowser
+
 # V1.21
 * fixes
   * [#92](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/92) added filestructure support up to R2014a
