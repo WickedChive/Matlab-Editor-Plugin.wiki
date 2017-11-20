@@ -2,7 +2,7 @@
 
 # V1.22
 * enhancements
-  * added vardiff in context menu to compare two variables in workbookbrowser
+  * added vardiff in context menu to compare two variables in workspace rowser
 
 # V1.21
 * fixes
