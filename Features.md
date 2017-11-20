@@ -32,10 +32,9 @@ when switching files in matlab the detail viewer will be updated automatically. 
 when switching files in matlab the current folder will be updated automatically. ![gfA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) (see image in previous section) will automatically toggle this behavior.
 
 # VarDiff
-[original implementation](http://de.mathworks.com/matlabcentral/fileexchange/64897-vardiff)
-Compares two Variables in Workspace
-![vardiff_context](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Vardiff_context.png)
+Compares two Variables in Workspace ([original implementation](http://de.mathworks.com/matlabcentral/fileexchange/64897-vardiff) by [Mikhail](https://de.mathworks.com/matlabcentral/profile/authors/2945398-mikhail))
 
+![vardiff_context](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Vardiff_context.png)
 ![vardiff_comp](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Vardiff_comp.png)
 
 # File Structure 
