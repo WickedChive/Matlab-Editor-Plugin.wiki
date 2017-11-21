@@ -2,7 +2,7 @@
 
 # V1.22
 * enhancements
-  * added vardiff in context menu to compare two variables in workspace rowser
+  * [#97](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/97) added vardiff in context menu to compare two variables in workspace rowser
 
 # V1.21
 * fixes
