@@ -54,7 +54,7 @@ Pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>V</kbd> willopen up the windo
 * MEP is on static path:
   * Preferences can changed in Matlab's default preference window
 * MEP is on dynamic path:
-  * execute: `p = at.mep.prefs.PrefsWindow.getInstance(); p.showDialog();`
+  * execute: `at.mep.Start.openPrefsPanel();`
   * or change properties with any text editor
 
 ![Preferences](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Preferences.PNG)
