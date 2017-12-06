@@ -5,7 +5,6 @@
   * [modifying matlab startup](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#modifying-matlabs-startup)
   * [Create custom keyboard callbacks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
   * [Live Templates](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates)
-  * [Custom KeyPress Callback](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
   * [Uninstall](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#uninstall)
 * [Features](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features)
   * [Default Keyboard Shortcuts](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#default-keyboard-shortcuts)
