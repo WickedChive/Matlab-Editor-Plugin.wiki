@@ -1,5 +1,5 @@
 # General
-* you need Matlab, the newer the better (only tested **R2014a**, **R2016b**, **R2017a**, **R2017b**)
+* you need Matlab, the newer the better (only tested **R2014a**, **R2016b**, **R2017a**, **R2017b** - also works with **R2018apre**)
 * you need to download the matconsolectl package here https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.4.2 (is included in [download](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases) page).
  > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
 * the package was changed in Version 1.11 from `at.justin.matlab` to `at.mep`
