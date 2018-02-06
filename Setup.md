@@ -5,8 +5,8 @@
 * the package was changed in Version 1.11 from `at.justin.matlab` to `at.mep`
 
 # Installation
-* download the jar files from the latest release ([V1.21](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder. If you rename them make sure that the name begins with `MEP` or with `matconsolectl`
-* execute `MEP_V####.jar` or follow the [Manual Installation](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#manual-installation)
+* download the jar files from the latest release ([V1.25](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder.
+* execute `MEP_V####.jar` or follow the [Manual Installation](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#manual-installation) if the installer does not work.
 
 ## Installer
 [[https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Installer.PNG]]
@@ -15,7 +15,7 @@
 * browse to the location of `*.jar` files, or the `javaclasspath.txt`
   * if there is no `javaclasspath.txt` type `winopen(prefdir)` and create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065)).
 * choose an installation directory for MEP
-* Manually remove Matlab's shortcut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`), and set desired shortcut in `.properties` file
+* It may be necessary to manually remove Matlab's shortcut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`). On some systems the bookmark viewer and storage does not work when the shortcut is used within Matlab.
 
 ### What it does
 The Installer will copy both `*.jar` files and `*.properties` to desired location and will modify the `javaclasspath.txt` accordingly.
@@ -31,7 +31,7 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 make sure to add matconsolectl before MEP)
   * **if there is no** javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065))
 * **Manually remove** Matlab's short cut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`), and set desired short cut in `.properties` file
-  * the removal might not be necessary, on some systems it conflicts with MEP and shortcut won't work and on some systems it just works)
+  * the removal might not be necessary. On some systems it conflicts with MEP and the shortcut won't work)
 * restart Matlab (if static path was chosen)
 * continue with the sections below
 
@@ -67,8 +67,8 @@ after that go to your `startup.m` file and add this line
     ks_MyKeyReleaseFunction = KeyStrokeUtil.getKeyStroke(java.awt.event.KeyEvent.VK_INSERT, ~ctrl, ~shift, alt, false);
     EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
-
-Now it (`startup.m`) should look like this:
+## `startup.m` example
+Your `startup.m` should look like something like this:
 ```Matlab
     at.mep.Start.start('C:/.../CustomProps.properties', ...
                        'C:/.../DefaultProps.properties');
