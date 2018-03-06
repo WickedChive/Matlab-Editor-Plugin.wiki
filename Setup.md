@@ -13,7 +13,7 @@
 
 * red means location is invalid either one or both `*.jar` files or `javaclasspath.txt` is not found.
 * browse to the location of `*.jar` files, or the `javaclasspath.txt`
-  * if there is no `javaclasspath.txt` type `winopen(prefdir)` and create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065)).
+  * if there is no `javaclasspath.txt` type `winopen(prefdir)` and create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/bringing-java-classes-and-methods-into-matlab-workspace.html#f111065) and [More Help](https://de.mathworks.com/help/matlab/matlab_external/static-path.html#bvnynym)).
 * choose an installation directory for MEP
 * It may be necessary to manually remove Matlab's shortcut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`). On some systems the bookmark viewer and storage does not work when the shortcut is used within Matlab.
 
