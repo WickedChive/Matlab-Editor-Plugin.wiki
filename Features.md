@@ -9,7 +9,7 @@
 * <kbd>ALT</kbd> + <kbd>INSERT</kbd>: [LiveTemplatesViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)
 * <kbd>CTRL</kbd> + <kbd>SPACE</kbd>: [quick searches](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#quick-search) live templates
 * <kbd>SHIFT</kbd> + <kbd>F9</kbd>: executes current line
-* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>: Opens recently closed editors window
+* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>: Opens [recently closed editors viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#recently-closed-editor)
 
 # Duplicate or Remove current line
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
