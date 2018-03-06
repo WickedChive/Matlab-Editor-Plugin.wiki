@@ -4,8 +4,8 @@
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F2</kbd>: opens [BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>: [Duplicates current line](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#duplicate-or-remove-current-line)
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>: [Deletes current line](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#duplicate-or-remove-current-line)
-* <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>: Moving current lines up
-* <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>: Moving current lines down
+* <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>: [Moving current lines up](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#moving-current-lines-up-or-down)
+* <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>: [Moving current lines down](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#moving-current-lines-up-or-down)
 * <kbd>ALT</kbd> + <kbd>INSERT</kbd>: [LiveTemplatesViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)
 * <kbd>CTRL</kbd> + <kbd>SPACE</kbd>: [quick searches](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#quick-search) live templates
 * <kbd>SHIFT</kbd> + <kbd>F9</kbd>: executes current line
