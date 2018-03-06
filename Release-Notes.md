@@ -1,8 +1,14 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
-# V1.22
+# V1.28
 * enhancements
-  * [#97](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/97) added vardiff in context menu to compare two variables in workspace rowser
+  * [#104](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/104) fileStructure now shows utility functions
+  * [#109](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/109) <kbd>ALT</kbd>+<kbd>SHIFT</kbd>+<kbd>ARROW UP/DOWN</kbd> moves currently selected lines up and down
+
+# V1.25
+* enhancements
+  * [#97](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/97) added vardiff in context menu to compare two variables in workspace browser
+  * [#102](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/102) Recently Closed editor stores recently closed between Matlab sessions
 
 # V1.21
 * fixes
