@@ -2,8 +2,8 @@
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>V</kbd>: opens [ClipboardStack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack)
 * <kbd>CTRL</kbd> + <kbd>F12</kbd>: opens [FileStructureViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#file-structure)
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>F2</kbd>: opens [BookmarksViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#bookmarks)
-* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>: Duplicates current line
-* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>: Deletes current line
+* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>: [Duplicates current line](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#duplicate-or-remove-current-line)
+* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>: [Deletes current line](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#duplicate-or-remove-current-line)
 * <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>: Moving current lines up
 * <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>: Moving current lines down
 * <kbd>ALT</kbd> + <kbd>INSERT</kbd>: [LiveTemplatesViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)
