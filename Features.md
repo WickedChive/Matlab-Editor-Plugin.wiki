@@ -14,6 +14,10 @@
 # Duplicate or Remove current line
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
 
+# Moving current lines up or down
+to move **down** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>, and to move **up** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>
+![lines up step 1](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/MoveLines_01.png) ![lines up step 2](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/MoveLines_02.png) ![lines up step 3](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/MoveLines_03.png)
+
 # Navigation History
 Every click, every editor opened will be added to a stack. If you have a 5-Button Mouse you can use the forward and backward button to move through your navigation history. On default 50 locations will be stored.
 
