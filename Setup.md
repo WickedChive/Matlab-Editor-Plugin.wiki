@@ -3,7 +3,7 @@
 * you need to download the matconsolectl package here https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.4.2 (is included in [download](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases) page).
  > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
 * the package was changed in Version 1.11 from `at.justin.matlab` to `at.mep`
-* be reminded, this is a hobby project i need for work, so i forget about things I've done and should do. So when i'm updating and changing the code, things might break apart except the ones i personally use the most (e.g. the installer is probably the least used function). Which leads me to [unit tests](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/16).
+* be reminded, this is a "hobby" project i need for work, so after some time i forget about things I've done and should do. So when i'm updating and changing the code, things might break apart except the ones i personally use the most (e.g. the installer is probably the least used function). Which leads me to [unit tests](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/16).
 
 # Installation
 * download the jar files from the latest release ([V1.25](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases)). Make sure that there is only one of each jar file in destination folder.
