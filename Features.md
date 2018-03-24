@@ -30,6 +30,7 @@ e.g.; (`| == cursor`)
 a = 1; |
 ```
 if you press <kbd>F9</kbd> nothing would happen, with <kbd>SHIFT</kbd> + <kbd>F9</kbd> it would select `a = 1;` and execute the selection.
+![lines up down](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/ExecuteCurrentLines.gif)
 
 # Auto Detail Viewer
 when switching files in matlab the detail viewer will be updated automatically. Changing the state of ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) (see image) will automatically toggle this behavior.
