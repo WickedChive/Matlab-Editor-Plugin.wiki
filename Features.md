@@ -32,12 +32,11 @@ a = 1; |
 if you press <kbd>F9</kbd> nothing would happen, with <kbd>SHIFT</kbd> + <kbd>F9</kbd> it would select `a = 1;` and execute the selection.
 ![lines up down](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/ExecuteCurrentLines.gif)
 
-# Auto Detail Viewer
-when switching files in matlab the detail viewer will be updated automatically. Changing the state of ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) (see image) will automatically toggle this behavior.
-![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DetailViewer.PNG)
+# Auto Detail Viewer / Switch Current Folder
+when switching files in matlab the detail viewer / current folder will be updated automatically. Changing the state of ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) / ![gfA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) (see gif) will automatically toggle this behavior.
 
-# Auto Switch Current Folder
-when switching files in matlab the current folder will be updated automatically. ![gfA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) (see image in previous section) will automatically toggle this behavior.
+![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/AutoSwitchCurrentFolderDetails.gif)
+
 
 # VarDiff
 Compares two Variables in Workspace ([inspired by VarDiff](http://de.mathworks.com/matlabcentral/fileexchange/64897-vardiff) by [Mikhail](https://de.mathworks.com/matlabcentral/profile/authors/2945398-mikhail))
