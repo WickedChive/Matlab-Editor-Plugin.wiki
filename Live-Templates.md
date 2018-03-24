@@ -1,4 +1,4 @@
-Live Templates are editor commands you can design to insert predefined code. Here's an example for the command `%this%` (is delivered within the package). When you type this command (`%this%`) into the editor the string gets replaced by the predefined text. This predefined text may include variables depending on what you want to achieve. `%this%`was designed to insert fully qualified name of the current class you're in (or function or script).
+Live Templates are editor commands you can design to insert predefined code. Here's an example for the command `%this%` (delivered within the package). When you type this a command into the editor the string gets replaced by the predefined text. This predefined text may include variables depending on what you want to achieve. `%this%` was designed to insert the fully qualified name of the current class you're in (or function, or script).
 
 ![LiveTemplates](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/LiveTemplates.gif)
 
