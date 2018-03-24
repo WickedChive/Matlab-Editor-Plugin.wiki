@@ -77,6 +77,10 @@ Editing matlab source code outside of matlab (e.g. notepad, or any version contr
 With <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd> you can access the recently closed editors to reopen them.
 ![RecentlyClosed](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/RecentlyClosed.PNG)
 
+# Dockable Windows
+Windows are dockable if `feature.enableDockableWindows` is set to `true` ([Properties](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/properties/DefaultProps.properties))
+![DockableWindows](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DockableWindows.png)
+
 # Custom key-release functions
 follow this link: [Custom key-release](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
 
