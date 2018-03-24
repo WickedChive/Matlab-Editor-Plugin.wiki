@@ -33,8 +33,7 @@ if you press <kbd>F9</kbd> nothing would happen, with <kbd>SHIFT</kbd> + <kbd>F9
 ![lines up down](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/ExecuteCurrentLines.gif)
 
 # Auto Detail Viewer / Switch Current Folder
-when switching files in matlab the detail viewer / current folder will be updated automatically. Changing the state of ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) / ![gfA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) (see gif) will automatically toggle this behavior.
-
+Switching editor tabs will update current folder and detail viewer. This behaviour can be directly changed in the detail viewer bar. Use ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) to toggle detail viewer and ![gfA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) to toggle follow cuurent editor.
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/AutoSwitchCurrentFolderDetails.gif)
 
 
