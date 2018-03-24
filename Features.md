@@ -13,6 +13,7 @@
 
 # Duplicate or Remove current line
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
+![duplicate delete line](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DuplicateDeleteLines.gif)
 
 # Moving current lines up or down
 to move **down** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>, and to move **up** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>
