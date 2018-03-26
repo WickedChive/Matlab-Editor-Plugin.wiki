@@ -4,6 +4,8 @@
 * enhancements
   * [#104](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/104) fileStructure now shows utility functions
   * [#109](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/109) <kbd>ALT</kbd>+<kbd>SHIFT</kbd>+<kbd>ARROW UP/DOWN</kbd> moves currently selected lines up and down
+  * [#113](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/113) Windows are now dockable `feature.enableDockableWindows = true`
+  * [#59](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/59) added a rudimentary Breakpointviewer
 
 # V1.25
 * enhancements
