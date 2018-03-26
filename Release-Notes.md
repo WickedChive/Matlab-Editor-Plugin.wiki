@@ -1,6 +1,6 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
-# V1.28
+# V1.30
 * enhancements
   * [#104](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/104) fileStructure now shows utility functions
   * [#109](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/109) <kbd>ALT</kbd>+<kbd>SHIFT</kbd>+<kbd>ARROW UP/DOWN</kbd> moves currently selected lines up and down
