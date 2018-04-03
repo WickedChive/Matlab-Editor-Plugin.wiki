@@ -6,6 +6,7 @@
   * [#109](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/109) <kbd>ALT</kbd>+<kbd>SHIFT</kbd>+<kbd>ARROW UP/DOWN</kbd> moves currently selected lines up and down
   * [#113](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/113) Windows are now dockable `feature.enableDockableWindows = true`
   * [#59](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/59) added a rudimentary Breakpointviewer
+  * [#115](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/115) <kbd>CTRL</kbd> + <kbd>X</kbd> adds string to clipboard stack
 
 # V1.25
 * enhancements
