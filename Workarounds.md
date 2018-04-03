@@ -7,6 +7,22 @@
 * Matlab won't start after Installing MEP (static path)
     * try adding `pause(10)` `in startup.m` before starting MEP ([#51](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/51))
     * make sure that `matconsolectl*.jar` is before `MEP_*.jar` in `javaclasspath.txt` and also if you type `javaclasspath`
+```
+>> javaclasspath
+
+		STATIC JAVA PATH
+
+	C:\Program Files\MATLAB\R2017b\java\patch                                                                 
+	BLA BLA BLA
+	C:\Program Files\MATLAB\R2017b\java\jar\zh_CN\web_connectivity_res.jar 
+        X:\Coding\MATLAB\MatlabEnvironment\MEP\matconsolectl-4.4.2.jar
+	E:\Coding\Intellij\MEP\out\artifacts\MEP_1_30\MEP_1.30.jar
+
+		DYNAMIC JAVA PATH
+
+		<empty>
+>> 
+```
 
 
 * Matlab is freezing when debugging [Custom Keypress Callbacks](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor) or [Variables for LiveTemplates](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#variables)
