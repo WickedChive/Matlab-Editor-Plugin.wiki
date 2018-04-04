@@ -12,18 +12,26 @@
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>: Opens [recently closed editors viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#recently-closed-editor)
 #### Customizing Shortcuts
 To customize shortcuts you've to manually edit your custom `.properties` file. Given MEP-Shortcuts should not interfere with Matlab's internal shortcuts. An exemption may be <kbd>CTRL</kbd>+<kbd>C</kbd>. Once changed you've to restart Matlab. Be reminded that I don't verify properties yet ([#14](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/14)).
+For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
+
 
 
 # Duplicate or Remove current line
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
 ![duplicate delete line](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DuplicateDeleteLines.gif)
 
+
+
 # Moving current lines up or down
 to move **down** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>, and to move **up** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>
 ![lines up down](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/MoveLines.gif)
 
+
+
 # Navigation History
 Every click, every editor opened will be added to a stack. If you have a 5-Button Mouse you can use the forward and backward button to move through your navigation history. On default 50 locations will be stored. Be reminded that Matlab is awkwardly selecting the line with forward/backward button. It just looks weird and does not affect navigating.
+
+
 
 # Execute current lines
 with <kbd>SHIFT</kbd> + <kbd>F9</kbd> you can execute the line(s) the cursor is currently on w/o selecting the whole line.
@@ -35,6 +43,8 @@ a = 1; |
 if you press <kbd>F9</kbd> nothing would happen, with <kbd>SHIFT</kbd> + <kbd>F9</kbd> it would select `a = 1;` and execute the selection.
 ![lines up down](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/ExecuteCurrentLines.gif)
 
+
+
 # Auto Detail Viewer / Switch Current Folder
 Switching editor tabs will update current folder and detail viewer. This behaviour can be directly changed in the detail viewer bar. Use ![dvA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/detail_viewer_A_16.png) to toggle detail viewer and ![gfA](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/resources/icons/go_to_folder_A_16.png) to toggle follow cuurent editor.
 ![AutDetailViewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/AutoSwitchCurrentFolderDetails.gif)
@@ -45,6 +55,8 @@ Compares two Variables in Workspace ([inspired by VarDiff](http://de.mathworks.c
 
 ![vardiff_context](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Vardiff_context.png)
 ![vardiff_comp](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Vardiff_comp.png)
+
+
 
 # File Structure 
 Opened via <kbd>CTRL</kbd> + <kbd>F12</kbd>, showing either sections or functions, pressing <kbd>CTRL</kbd> +  <kbd>R</kbd> toggles regex search.
