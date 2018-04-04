@@ -10,6 +10,9 @@
 * <kbd>CTRL</kbd> + <kbd>SPACE</kbd>: [quick searches](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#quick-search) live templates
 * <kbd>SHIFT</kbd> + <kbd>F9</kbd>: executes current line
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>: Opens [recently closed editors viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#recently-closed-editor)
+#### Customizing Shortcuts
+To customize shortcuts you've to manually edit your custom `.properties` file. Given MEP-Shortcuts should not interfere with Matlab's internal shortcuts. An exemption may be <kbd>CTRL</kbd>+<kbd>C</kbd>. Once changed you've to restart Matlab. Be reminded that I don't verify properties yet ([#14](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/14)).
+
 
 # Duplicate or Remove current line
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
