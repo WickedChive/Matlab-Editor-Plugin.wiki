@@ -1,6 +1,6 @@
 # General
 * obviously you need Matlab. I only use the currently newest available Matlab version, this includes pre-releases.
-* you need to download the matconsolectl package here https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.4.2 (is included in [download](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases) page).
+* you need to download the matconsolectl package here https://mvnrepository.com/artifact/com.diffplug.matsim/matconsolectl/4.5.0 (is included in [download](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases) page).
  > matconsolectl: All code up to tags/original: Copyright (c) 2013, Joshua Kaplan)
 * the package was changed in Version 1.11 from `at.justin.matlab` to `at.mep`
 * be reminded, this is a "hobby" project I need for work, so after some time I forget about things I've done and should do. So when I'm updating and changing the code, things might break apart except the ones I personally use the most (e.g. the installer is probably the least used function). Which leads me to [unit tests](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/16).
