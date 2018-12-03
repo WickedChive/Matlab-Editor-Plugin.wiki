@@ -21,7 +21,7 @@
 Alternatively you can run it via command line (not before V1.35) 
 The first argument is the path to the folder containing both `.jar` files. The second argument is the path to `javaclasspath.txt` and the third argument is the installation directory.
 ```
-java -jar .\MEP_1.34.jar "C:\...downloads" "C:\...\javaclasspath.txt" "C:\...\MEP"
+java -jar .\MEP_1.35.jar "C:\...downloads" "C:\...\javaclasspath.txt" "C:\...\MEP"
 ```
 
 ### What it does
