@@ -18,6 +18,12 @@
 * choose an installation directory for MEP
 * It may be necessary to manually remove Matlab's shortcut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`). On some systems the bookmark viewer and storage does not work when the shortcut is used within Matlab.
 
+Alternatively you can run it via command line (not before V1.35) 
+The first argument is the path to the folder containing both `.jar` files. The second argument is the path to `javaclasspath.txt` and the third argument is the installation directory.
+```
+java -jar .\MEP_1.34.jar "C:\...downloads" "C:\...\javaclasspath.txt" "C:\...\MEP"
+```
+
 ### What it does
 The Installer will copy both `*.jar` files and `*.properties` to desired location and will modify the `javaclasspath.txt` accordingly.
 
