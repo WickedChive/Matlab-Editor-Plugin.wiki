@@ -32,25 +32,25 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 make sure to add matconsolectl before MEP)
   * **if there is no** javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/java-class-path.html) and [More Help](https://de.mathworks.com/help/matlab/matlab_external/static-path.html#bvnynym)).
 
-<details>
-<summary>MatLab documentation</summary>
+    <details>
+    <summary>MatLab documentation</summary>
 
-Create javaclasspath.txt File
-Each line in the javaclasspath.txt file contains a reference to a Java class folder or JAR file. To create the file:
+    Create javaclasspath.txt File
+    Each line in the javaclasspath.txt file contains a reference to a Java class folder or JAR file. To create the file:
 
-1. Create an ASCII text file named javaclasspath.txt.
-1. Enter the name of a Java class folder or JAR file, one per line. The format of the name depends on how the class is defined.
-    * For classes defined in Java packages, see Add Packages.
-    * For classes defined in individual .class files, see Add Individual (Unpackaged) Classes.
-    * For classes defined in Java Archive (JAR) files, see Add JAR File Classes.
-1. Simplify folder specifications in cross-platform environments by using the $matlabroot, $arch, and $jre_home macros.
-1. Save the file in your preferences folder. To view the location of the preferences folder, type:
-`prefdir`
+    1. Create an ASCII text file named javaclasspath.txt.
+    1. Enter the name of a Java class folder or JAR file, one per line. The format of the name depends on how the class is defined.
+        * For classes defined in Java packages, see Add Packages.
+        * For classes defined in individual .class files, see Add Individual (Unpackaged) Classes.
+        * For classes defined in Java Archive (JAR) files, see Add JAR File Classes.
+    1. Simplify folder specifications in cross-platform environments by using the $matlabroot, $arch, and $jre_home macros.
+    1. Save the file in your preferences folder. To view the location of the preferences folder, type:
+    `prefdir`
 
-    Alternatively, save the `javaclasspath.txt` file in your MATLAB startup folder. To identify the startup folder, type pwd at the command line immediately after starting MATLAB. Classes specified in the `javaclasspath.txt` file in the startup folder appear on the path before classes specified in the file in the preferences folder. If a class appears in more than one folder or jar file, then Java uses the first one it finds.
+        Alternatively, save the `javaclasspath.txt` file in your MATLAB startup folder. To identify the startup folder, type pwd at the command line immediately after starting MATLAB. Classes specified in the `javaclasspath.txt` file in the startup folder appear on the path before classes specified in the file in the preferences folder. If a class appears in more than one folder or jar file, then Java uses the first one it finds.
 
-1. Restart MATLAB.
-</details>
+    1. Restart MATLAB.
+    </details>
 
 * **Manually remove** Matlab's short cut for Bookmarks (`preferences>Matlab>Keyboard>Shortcut>Set/Clear Bookmark`), and set desired short cut in `.properties` file
   * the removal might not be necessary. On some systems it conflicts with MEP and the shortcut won't work)
