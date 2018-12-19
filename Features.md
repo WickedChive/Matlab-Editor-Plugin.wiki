@@ -23,8 +23,6 @@ For a complete list of Keyboard Constants follow this link: [docs KeyEvent](http
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
 ![duplicate delete line](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DuplicateDeleteLines.gif)
 
-# Local History
-opens up local history viewer. On default Matlab's difference viewer is used. File changes are being stored on <kbd>CTRL</kbd> + <kbd>S</kbd>.
 
 # Moving current lines up or down
 to move **down** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>, and to move **up** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>
@@ -103,6 +101,9 @@ Windows are dockable if `feature.enableDockableWindows` is set to `true` ([Prope
 
 # Custom key-release functions
 follow this link: [Custom key-release](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor)
+
+# Local History
+opens up local history viewer. On default Matlab's difference viewer is used. File changes are being stored on <kbd>CTRL</kbd> + <kbd>S</kbd>. To setup click [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Local-History-Setup)
 
 # Live Templates
 Follow [this link](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates)
