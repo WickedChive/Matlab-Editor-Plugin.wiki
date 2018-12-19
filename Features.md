@@ -10,10 +10,12 @@
 * <kbd>CTRL</kbd> + <kbd>SPACE</kbd>: [quick searches](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#quick-search) live templates
 * <kbd>SHIFT</kbd> + <kbd>F9</kbd>: executes current line
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>: Opens [recently closed editors viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#recently-closed-editor)
-* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>H</kbd>: **[Local History viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#local-history)**
+* <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>H</kbd>: [Local History viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#local-history)
+
 #### Customizing Shortcuts
 To customize shortcuts you've to manually edit your custom `.properties` file. Given MEP-Shortcuts should not interfere with Matlab's internal shortcuts. An exemption may be <kbd>CTRL</kbd>+<kbd>C</kbd>. Once changed you've to restart Matlab. Be reminded that I don't verify properties yet ([#14](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/14)).
 For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
+
 
 
 
@@ -21,7 +23,8 @@ For a complete list of Keyboard Constants follow this link: [docs KeyEvent](http
 to **duplicate** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>D</kbd>, and to **remove** current line press <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>Y</kbd>
 ![duplicate delete line](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/DuplicateDeleteLines.gif)
 
-
+# Local History
+opens up local history viewer. On default Matlab's difference viewer is used. File changes are being stored on <kbd>CTRL</kbd> + <kbd>S</kbd>.
 
 # Moving current lines up or down
 to move **down** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW DOWN</kbd>, and to move **up** press <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ARROW UP</kbd>
