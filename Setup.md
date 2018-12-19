@@ -33,6 +33,7 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
   * copy `DefaultProps.properties` from properties folder and insert it in the same folder as the `*.jar` files.
   * copy `DefaultProps.properties` and rename it to `CustomProps.properties`.
   * to enable live templates follow the instructions found [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#setup)
+  * to enable local history follow the instructions found [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Local-History-Setup)
 * Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files 
   * optionally you can add them dynamically with `javaaddpath('C:\Programme\Matlab\MEP\*.jar')`, just 
 make sure to add matconsolectl before MEP)
