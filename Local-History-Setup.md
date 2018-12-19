@@ -3,7 +3,7 @@ Only available in a currently not released Version (V1.35)
 ## Update `*.properties`
 * set `feature.enableLocalHistory` to `true`
 * set `localHistory.daysToKeep` to desired scalar positive non zero integer value.
-  * This value how long changes are stored in days.
+  * This value represents how long changes are stored in days.
   * default value is `5` days
 * set `kb.localHistory` to desired keyboard shortcut
 * set `kb.save` to a value that matches your keyboard save shortcut.
