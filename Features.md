@@ -10,6 +10,7 @@
 * <kbd>CTRL</kbd> + <kbd>SPACE</kbd>: [quick searches](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#quick-search) live templates
 * <kbd>SHIFT</kbd> + <kbd>F9</kbd>: executes current line
 * <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>: Opens [recently closed editors viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#recently-closed-editor)
+* **[Local History](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#local-history)**: <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>H</kbd> local history viewer
 #### Customizing Shortcuts
 To customize shortcuts you've to manually edit your custom `.properties` file. Given MEP-Shortcuts should not interfere with Matlab's internal shortcuts. An exemption may be <kbd>CTRL</kbd>+<kbd>C</kbd>. Once changed you've to restart Matlab. Be reminded that I don't verify properties yet ([#14](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/14)).
 For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
