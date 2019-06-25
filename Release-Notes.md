@@ -10,8 +10,6 @@
   * throw less "expected" errors.
   * installation for Java8 [#144](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/144)
 
-If you've updated to V1.33. Update as soon as possible, I've made a mistake.
-
 # V1.30
 * enhancements
   * [#104](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/104) fileStructure now shows utility functions
