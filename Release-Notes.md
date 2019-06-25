@@ -1,5 +1,17 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.34
+* enhancements
+  * [#128](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/128) Evaluate Current Line, Jump to next lines
+  * [#144](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/144) commandline installation Java8 
+
+* fixes
+  * [#142](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/142) Attribute LEARNABLE
+  * throw less "expected" errors.
+  * installation for Java8 [#144](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/144)
+
+If you've updated to V1.33. Update as soon as possible, I've made a mistake.
+
 # V1.30
 * enhancements
   * [#104](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/104) fileStructure now shows utility functions
