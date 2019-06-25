@@ -1,5 +1,9 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
+# V1.37
+* enhancements
+  * [#116](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/116) Local History primitive implementation
+
 # V1.34
 * enhancements
   * [#128](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/128) Evaluate Current Line, Jump to next lines
