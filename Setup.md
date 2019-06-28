@@ -71,7 +71,7 @@ If you want to start this plugin on every startup of Matlab you have to modify `
                        'C:/.../DefaultProps.properties');
 ```
 
-## Creating custom key press callbacks in editor
+## Creating custom key press callbacks in editor (optional)
 create `MyKeyReleaseFunction.m` in Matlab's search path
  ```Matlab
     function out = MyKeyReleaseFunction(actionEvent)
