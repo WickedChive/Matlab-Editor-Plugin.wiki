@@ -114,6 +114,8 @@ Your `startup.m` should look like something like this:
 ```
 For a complete list of Keyboard Constants follow this link: [docs KeyEvent](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
 
+Use `VK_META` instead of `VK_CONTROL` if you're on a MAC (correct me if i'm wrong, i have zero experience regarding MACs).
+
 # Uninstall
 * Type `edit javaclasspath.txt` and remove the lines containing `MEP_*.jar` and `matconsolect*.jar`.
 * remove necessary lines from `startup.m`
