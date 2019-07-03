@@ -1,5 +1,3 @@
-Only available in a currently not released Version (V1.35)
-
 ## Update `*.properties`
 * set `feature.enableLocalHistory` to `true`
 * set `localHistory.daysToKeep` to desired scalar positive non zero integer value.
