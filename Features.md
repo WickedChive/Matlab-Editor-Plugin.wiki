@@ -74,6 +74,7 @@ Pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>V</kbd> willopen up the windo
 ![ClipboardStack](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/ClipboardStack.PNG)
 
 # Preferences
+* The Preference Dialog is ... bad... for now use any text editor and edit `.properties` directly
 * MEP is on static path:
   * Preferences can changed in Matlab's default preference window
 * MEP is on dynamic path:
