@@ -32,11 +32,17 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
         editor = at.mep.editor.EditorWrapper.getActiveEditor();
 
         % get line above
-        int[] se = at.mep.editor.EditorWrapper.getCurrentLinesStartEnd(editor);
-        int lineAbove = se[0] - 1;
-        if (lineAbove < 1) return;
+        % --------------------------------------------------------------
+        % you may have to convert an java int[] to an matlab double vector (1xN)
+        se = at.mep.editor.EditorWrapper.getCurrentLinesStartEnd(editor);
+        lineAbove = se(1) - 1;
+        if (lineAbove < 1)
+            % in First line, cannot go any further above
+            return;
+        end
 
         // get lines to move
+        % --------------------------------------------------------------
         String[] strings = EditorWrapper.getTextArrayFast(editor);
         int anzStrings = se[1] - se[0] + 1 + 1;
         List<String> strings2Insert = new ArrayList<>(anzStrings);
@@ -45,15 +51,18 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
         }
 
         // move line above below others
+        % --------------------------------------------------------------
         strings2Insert.add(strings2Insert.remove(0));
 
         // replace new ordered text
+        % --------------------------------------------------------------
         int posS = EditorWrapper.lc2pos(editor, lineAbove, 0);
         int posE = EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 1, Integer.MAX_VALUE) + 1;
         EditorWrapper.setSelectionPosition(editor, posS, posE);
         EditorWrapper.setSelectedTxt(editor, String.join("", strings2Insert));
 
         // select same lines as before
+        % --------------------------------------------------------------
         posS = EditorWrapper.lc2pos(editor, lineAbove, 0);
         posE = EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 2, Integer.MAX_VALUE);
         EditorWrapper.setSelectionPosition(editor, posS, posE);
