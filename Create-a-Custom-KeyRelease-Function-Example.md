@@ -24,14 +24,15 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
         if nargin == 0; out = []; return; end
         % this is necessary, the first thing happen is trying find out whether 
         % the passed function is a valid matlab function or not
-        % * I strongly advise you not to debug these functions via keyboard command (matlab will most likely freeze). 
-        %Instead call it from command line. If you need access to `actionEvent` use `assignin('base','actionEvent',actionEvent)`
+        %
+        % I strongly advise you not to debug these functions via keyboard command (matlab will most likely freeze). 
+        % Instead call it from command line. If you need access to `actionEvent` use `assignin('base','actionEvent',actionEvent)`
         
         % The currently active Editor where Matlab has to focus on.
-        activeEditor = at.mep.editor.EditorWrapper.getActiveEditor();
+        editor = at.mep.editor.EditorWrapper.getActiveEditor();
 
-        // get line above
-        int[] se = EditorWrapper.getCurrentLinesStartEnd(editor);
+        % get line above
+        int[] se = at.mep.editor.EditorWrapper.getCurrentLinesStartEnd(editor);
         int lineAbove = se[0] - 1;
         if (lineAbove < 1) return;
 
