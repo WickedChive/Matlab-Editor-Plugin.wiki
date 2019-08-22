@@ -41,10 +41,10 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
             return;
         end
 
-        // get lines to move
+        % get lines to move
         % --------------------------------------------------------------
         % you might have to convert a java String[] into an Matlab String or Cell-Character array
-        strings = string(EditorWrapper.getTextArrayFast(editor));
+        strings = string(at.mep.editor.EditorWrapper.getTextArrayFast(editor));
         anzStrings = se(2) - se(1) + 1 + 1;
         strings2Insert = strings(anzStrings,1);
         for ii = 1:anzStrings
@@ -52,21 +52,21 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
             strings2Insert(ii) = strings(lineAbove-1 + i);
         end
 
-        // move line above below others
+        % move line above below others
         % --------------------------------------------------------------
         strings2Insert(first empty entry) = strings2Insert; % .remove(0) ... i don't know what this does in the moment
 
-        // replace new ordered text
+        % replace new ordered text
         % --------------------------------------------------------------
-        int posS = EditorWrapper.lc2pos(editor, lineAbove, 0);
-        int posE = EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 1, Integer.MAX_VALUE) + 1;
-        EditorWrapper.setSelectionPosition(editor, posS, posE);
-        EditorWrapper.setSelectedTxt(editor, String.join("", strings2Insert));
+        posS = at.mep.editor.EditorWrapper.lc2pos(editor, lineAbove, 0);
+        posE = at.mep.editor.EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 1, Integer.MAX_VALUE) + 1;
+        at.mep.editor.EditorWrapper.setSelectionPosition(editor, posS, posE);
+        at.mep.editor.EditorWrapper.setSelectedTxt(editor, String.join("", strings2Insert));
 
-        // select same lines as before
+        % select same lines as before
         % --------------------------------------------------------------
-        posS = EditorWrapper.lc2pos(editor, lineAbove, 0);
-        posE = EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 2, Integer.MAX_VALUE);
-        EditorWrapper.setSelectionPosition(editor, posS, posE);
+        posS = at.mep.editor.EditorWrapper.lc2pos(editor, lineAbove, 0);
+        posE = at.mep.editor.EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 2, Integer.MAX_VALUE);
+        at.mep.editor.EditorWrapper.setSelectionPosition(editor, posS, posE);
 ```
 
