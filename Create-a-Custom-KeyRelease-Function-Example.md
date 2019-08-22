@@ -30,7 +30,7 @@ https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/0f2baad52206b38dac17a7c
         % I strongly advise you not to debug these functions via keyboard command (matlab will most likely freeze). 
         % Instead call it from command line. If you need access to `actionEvent` use `assignin('base','actionEvent',actionEvent)`
         
-        % The currently active Editor where Matlab has to focus on.
+        % The currently active Editor where Matlab has the focus on.
         editor = at.mep.editor.EditorWrapper.getActiveEditor();
 
         % get line above
