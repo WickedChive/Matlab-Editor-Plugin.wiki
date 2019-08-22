@@ -43,16 +43,18 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
 
         // get lines to move
         % --------------------------------------------------------------
-        String[] strings = EditorWrapper.getTextArrayFast(editor);
-        int anzStrings = se[1] - se[0] + 1 + 1;
-        List<String> strings2Insert = new ArrayList<>(anzStrings);
-        for (int i = 0; i < anzStrings; i++) {
-            strings2Insert.add(i, strings[lineAbove-1 + i]);
-        }
+        % you might have to convert a java String[] into an Matlab String or Cell-Character array
+        strings = string(EditorWrapper.getTextArrayFast(editor));
+        anzStrings = se(2) - se(1) + 1 + 1;
+        strings2Insert = strings(anzStrings,1);
+        for ii = 1:anzStrings
+            % might have introduced an Off-By-One-Error
+            strings2Insert(ii) = strings(lineAbove-1 + i);
+        end
 
         // move line above below others
         % --------------------------------------------------------------
-        strings2Insert.add(strings2Insert.remove(0));
+        strings2Insert(first empty entry) = strings2Insert; % .remove(0) ... i don't know what this does in the moment
 
         // replace new ordered text
         % --------------------------------------------------------------
