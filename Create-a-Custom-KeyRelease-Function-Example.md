@@ -54,19 +54,20 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
 
         % move line above below others
         % --------------------------------------------------------------
-        strings2Insert(first empty entry) = strings2Insert; % .remove(0) ... i don't know what this does in the moment
+        strings2Insert$(first empty entry) = strings2Insert; % .remove(0) ... i don't know what this does in the moment
 
-        % replace new ordered text
-        % --------------------------------------------------------------
+        % replace new ordered 
         posS = at.mep.editor.EditorWrapper.lc2pos(editor, lineAbove, 0);
-        posE = at.mep.editor.EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 1, Integer.MAX_VALUE) + 1;
+        % intmax() might need to be adjusted
+        posE = at.mep.editor.EditorWrapper.lc2pos(editor, lineAbove + anzStrings - 1, intmax()) + 1;
         at.mep.editor.EditorWrapper.setSelectionPosition(editor, posS, posE);
         at.mep.editor.EditorWrapper.setSelectedTxt(editor, String.join("", strings2Insert));
 
         % select same lines as before
         % --------------------------------------------------------------
         posS = at.mep.editor.EditorWrapper.lc2pos(editor, lineAbove, 0);
-        posE = at.mep.editor.EditorWrapper.lc2pos(editor,lineAbove + anzStrings - 2, Integer.MAX_VALUE);
+        % intmax() might need to be adjusted
+        posE = at.mep.editor.EditorWrapper.lc2pos(editor, lineAbove + anzStrings - 2, intmax);
         at.mep.editor.EditorWrapper.setSelectionPosition(editor, posS, posE);
 ```
 
