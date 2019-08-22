@@ -102,13 +102,15 @@ Your `startup.m` should look like something like this:
     at.mep.Start.start('C:/.../CustomProps.properties', ...
                        'C:/.../DefaultProps.properties');
 
+    % Custom keyboard Shortcuts:
     import at.mep.util.*;
     import at.mep.editor.*;
 
     ctrl = true;
     shift = true;
     alt = true;
-
+    
+    % Example Shortcut
     ks_MyKeyReleaseFunction = KeyStrokeUtil.getKeyStroke(java.awt.event.KeyEvent.VK_INSERT, ~ctrl, ~shift, alt, false);
     EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
