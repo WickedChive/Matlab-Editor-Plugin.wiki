@@ -49,7 +49,7 @@ FYI: I've written this without Matlab. I did not have the time to test this yet.
         strings2Insert = strings(anzStrings,1);
         for ii = 1:anzStrings
             % might have introduced an Off-By-One-Error
-            strings2Insert(ii) = strings(lineAbove-1 + i);
+            strings2Insert(ii) = strings(lineAbove-1 + ii);
         end
 
         % move line above below others
