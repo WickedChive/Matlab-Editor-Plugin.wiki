@@ -99,10 +99,12 @@ after that go to your `startup.m` file and add these lines
 ## `startup.m` example
 Your `startup.m` should look like something like this:
 ```Matlab
+    % MEP-Startup (necessary)
     at.mep.Start.start('C:/.../CustomProps.properties', ...
                        'C:/.../DefaultProps.properties');
 
-    % Custom keyboard Shortcuts:
+    % -~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=-~=
+    % Custom keyboard Shortcuts (Optional):
     import at.mep.util.*;
     import at.mep.editor.*;
 
