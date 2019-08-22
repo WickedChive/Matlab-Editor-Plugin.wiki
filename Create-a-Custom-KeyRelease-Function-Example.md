@@ -56,7 +56,7 @@ https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/0f2baad52206b38dac17a7c
 
         % move line above below others
         % --------------------------------------------------------------
-        strings2Insert$(first empty entry) = strings2Insert; % .remove(0) ... i don't know what this does in the moment
+        strings2Insert$(first empty entry) = strings2Insert; % .remove(0) ... i don't know what this does in the moment, remove the first character?
 
         % replace new ordered 
         posS = at.mep.editor.EditorWrapper.lc2pos(editor, lineAbove, 0);
