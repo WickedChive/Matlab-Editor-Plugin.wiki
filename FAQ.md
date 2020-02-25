@@ -1,8 +1,10 @@
 ## Unsupported major.minor version ##.#
-This package is compiled for the latest Matlab Version. Matlab R2019b uses Java 8 if you see this error your Matlab uses an older version of Java. Alternativle there is a Java-7 package available [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases). 
+This package is compiled for the latest Matlab Version. Matlab R2019b uses Java 8 if you see this error your Matlab uses an older version of Java. Alternatively there is a Java-7 package available [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/releases). 
 
 <details><summary>Java-7 Packages</summary>
- - place  holder
+
+![Java-7-Packages](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Java-7-packages.png)
+
 </details>
 
 Type `ver` in Matlab Command window to see what version you have.
