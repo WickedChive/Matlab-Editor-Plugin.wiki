@@ -32,3 +32,4 @@
   * [Settings](https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/src/at/mep/prefs/Settings.java)
 * [Workarounds](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Workarounds)
 * [Dependencies](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Dependencies)
+* [FAQ](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/FAQ)
