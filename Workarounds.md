@@ -31,3 +31,5 @@
 * BookmarksViewer is not showing up
   * create a custom [key press callback](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#creating-custom-key-press-callbacks-in-editor) containing this line `at.mep.gui.bookmarks.BookmarksViewer.getInstance().showDialog()`
   * i know this sounds weird, but have you tried to press the combination and release <kbd>CTRL</kbd> and <kbd>SHIFT</kbd> first before releasing <kbd>F2</kbd>? (i don't know why it doesn't work the same way as for example [ClipboardStack](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Features#clipboard-stack))
+
+* `Unsupported major.minor version` more details [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/FAQ#unsupported-majorminor-version-)
