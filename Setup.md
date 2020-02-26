@@ -10,6 +10,7 @@
 * execute `MEP_V####.jar` or follow the [Manual Installation](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#manual-installation) if the installer does not work.
 
 ## Installer
+<details><summary> broken </summary>
 [[https://github.com/GavriYashar/Matlab-Editor-Plugin/blob/master/wikiStuff/Installer.PNG]]
 
 * red means location is invalid either one or both `*.jar` files or `javaclasspath.txt` is not found.
@@ -26,6 +27,8 @@ java -jar .\MEP_1.35.jar "C:\...downloads" "C:\...\javaclasspath.txt" "C:\...\ME
 
 ### What it does
 The Installer will copy both `*.jar` files and `*.properties` to desired location and will modify the `javaclasspath.txt` accordingly.
+
+</details>
 
 ## Manual Installation
 * Copy both jar files to desired location. e.g.: `C:\Programme\Matlab\MEP\`
@@ -72,6 +75,7 @@ If you want to start this plugin on every startup of Matlab you have to modify `
 ```
 
 ## Creating custom key press callbacks in editor (optional)
+<details><summary>Optional - Configuration </summary>
 [Examples](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Create-a-Custom-KeyRelease-Function-Example)
 create `MyKeyReleaseFunction.m` in Matlab's search path
  ```Matlab
@@ -97,6 +101,8 @@ after that go to your `startup.m` file and add these lines
     ks_MyKeyReleaseFunction = KeyStrokeUtil.getKeyStroke(java.awt.event.KeyEvent.VK_INSERT, ~ctrl, ~shift, alt, false);
     EditorApp.addMatlabCallback('MyKeyReleaseFunction', ks_MyKeyReleaseFunction , 'MyKeyReleaseFunction');
 ```
+</details>
+
 ## `startup.m` example
 Your `startup.m` should look like something like this:
 ```Matlab
