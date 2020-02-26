@@ -76,6 +76,7 @@ If you want to start this plugin on every startup of Matlab you have to modify `
 
 ## Creating custom key press callbacks in editor (optional)
 <details><summary>Optional - Configuration </summary>
+
 [Examples](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Create-a-Custom-KeyRelease-Function-Example)
 create `MyKeyReleaseFunction.m` in Matlab's search path
  ```Matlab
