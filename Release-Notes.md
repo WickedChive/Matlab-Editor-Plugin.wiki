@@ -1,8 +1,9 @@
 [Complete history](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues?q=is%3Aissue+is%3Aclosed) since V1637b
 
-# V1.37
+# V1.38
 * enhancements
   * [#116](https://github.com/GavriYashar/Matlab-Editor-Plugin/issues/116) Local History primitive implementation
+  * [LiveTemplate UTF-8 Support](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#v138--matlab-r2020a)
 
 # V1.34
 * enhancements
