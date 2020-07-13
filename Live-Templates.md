@@ -12,7 +12,7 @@ Also make sure that `feature.enableReplacements` is set to `true` (see [preferen
 If the [startup](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#modifying-matlabs-startup) doesn't add the pathes to the properties you have to set `path.mepr.var=D\:\\<INSTALLDIR>\\Replacements\\Variables` and `path.mepr.rep=D\:\\<INSTALLDIR>\\Replacements`
 
 ## V1.38 / Matlab R2020a
-In your `default.properties`-File you should change the `charset.mepr` to the desired characterset ([matlab documentation](https://de.mathworks.com/help/matlab/matlab_env/how-the-matlab-process-uses-locale-settings.html))
+In your `default.properties`-File you should change the `charset.mepr` to the desired characterset, use the Status-Bar to see what character encoding your LiveTemplates have. ([matlab release notes](https://de.mathworks.com/help/matlab/release-notes.html?rntext=utf-8&startrelease=R2020a&endrelease=R2020a&groupby=release&sortby=descending&searchHighlight=utf-8))
 
 # How to use Live Templates
 I've delivered some basic templates for you as examples. You can either insert them via the Viewer (see [Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)) or typing the command directly e.g. `%THIS%`.
