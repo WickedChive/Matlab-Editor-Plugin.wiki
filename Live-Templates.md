@@ -13,6 +13,8 @@ If the [startup](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Setup#
 
 ## V1.38 / Matlab R2020a
 In your `default.properties`-File you should change the `charset.mepr` to the desired characterset, use the Status-Bar to see what character encoding your LiveTemplates have. ([matlab release notes](https://de.mathworks.com/help/matlab/release-notes.html?rntext=utf-8&startrelease=R2020a&endrelease=R2020a&groupby=release&sortby=descending&searchHighlight=utf-8))
+![](https://de.mathworks.com/help/matlab/20a_editor_encodingindication.png)
+
 
 # How to use Live Templates
 I've delivered some basic templates for you as examples. You can either insert them via the Viewer (see [Viewer](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#viewer)) or typing the command directly e.g. `%THIS%`.
