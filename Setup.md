@@ -31,7 +31,7 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
 </details>
 
 ## Manual Installation
-* Copy both jar files to desired location. e.g.: `C:\Programme\Matlab\MEP\`
+* Copy both jar files to desired location (must be a user-writable folder) e.g. `%appdata%\MathWorks\MATLAB\R2020b\MEP\`
 * Open `MEP_*.jar` with any archive viewer (e.g. 7zip).
   * copy `DefaultProps.properties` from properties folder and insert it in the same folder as the `*.jar` files.
   * copy `DefaultProps.properties` and rename it to `CustomProps.properties`.
