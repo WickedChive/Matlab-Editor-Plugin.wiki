@@ -33,3 +33,4 @@
 * [Workarounds](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Workarounds)
 * [Dependencies](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Dependencies)
 * [FAQ](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/FAQ)
+  * [IntelliJ-Setup](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Intellij)
