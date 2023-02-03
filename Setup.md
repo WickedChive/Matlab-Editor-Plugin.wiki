@@ -38,6 +38,10 @@ The Installer will copy both `*.jar` files and `*.properties` to desired locatio
   * to enable live templates follow the instructions found [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Live-Templates#setup) (optional)
   * to enable local history follow the instructions found [here](https://github.com/GavriYashar/Matlab-Editor-Plugin/wiki/Local-History-Setup) (optional)
 * Type `edit javaclasspath.txt` in matlab and add both of `*.jar` files 
+  ```
+    C:\...\matconsolectl*.jar
+    C:\...\MEP*.jar
+  ```
   * optionally you can add them dynamically with `javaaddpath('C:\Programme\Matlab\MEP\*.jar')`, just 
 make sure to add matconsolectl before MEP)
   * **if there is no** javaclasspath.txt type `winopen(prefdir)`, create a `javaclasspath.txt` file ([Matlab Help](https://de.mathworks.com/help/matlab/matlab_external/java-class-path.html) and [More Help](https://de.mathworks.com/help/matlab/matlab_external/static-path.html#bvnynym)).
